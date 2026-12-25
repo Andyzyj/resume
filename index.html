@@ -2288,7 +2288,232 @@ font:650 clamp(23px,2.02vw,37px)/1.12 var(--ui);letter-spacing:-.063em;color:#f1
  #ue-theatre .ue-info{padding:16px 20px}
  #ue-theatre .ue-caption{margin:10px 0}
 }
-</style></head>
+</style><style>
+.cover-en{display:contents}
+.cover-en .cover-copy{display:none}
+html[lang="en"] .film-art{container-type:inline-size}
+html[lang="en"] .cover-en{display:block;position:absolute;inset:0;overflow:hidden;isolation:isolate;font-family:Arial,sans-serif;color:#fff;pointer-events:none}
+html[lang="en"] .film-art .cover-en{z-index:1}
+html[lang="en"] .film-time{z-index:2}
+html[lang="en"] .cover-en img,html[lang="en"] #r-doc .r-gallery .cover-en img{position:absolute;inset:0;width:100%;height:100%;margin:0;object-fit:cover;visibility:visible}
+html[lang="en"] .cover-en .cover-copy{position:absolute;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:.97;letter-spacing:-.045em;font-weight:900;text-shadow:0 .04em .08em #0009}
+html[lang="en"] .cover-en .cover-title{font-size:10cqw}
+html[lang="en"] .cover-en .cover-sub{font-size:5cqw;letter-spacing:.01em;margin-top:.15em}
+html[lang="en"] .cover-binary{background:radial-gradient(ellipse at 50% 90%,#12350b,#020b07 75%)}
+html[lang="en"] .cover-binary img{clip-path:inset(40% 0 0)}
+html[lang="en"] .cover-binary .cover-copy{inset:3% 0 auto}
+html[lang="en"] .cover-binary .cover-title{color:#b8ff07}
+html[lang="en"] .cover-count{background:repeating-conic-gradient(from 5deg at 50% 65%,#f6efd9 0deg 5deg,#ddd4bb 5.5deg 6deg,#f6efd9 6.5deg 11deg)}
+html[lang="en"] .cover-count img{clip-path:polygon(13% 32%,65% 32%,65% 100%,13% 100%)}
+html[lang="en"] .cover-count .cover-copy{inset:3% 0 auto;color:#141414;text-shadow:none}
+html[lang="en"] .cover-count .cover-title{font-size:9cqw;font-style:italic}
+html[lang="en"] .cover-count .cover-sub{padding:.1em .45em;background:#f56323;color:#17130f;font-size:4cqw;transform:rotate(-3deg)}
+html[lang="en"] .cover-tide{background:radial-gradient(ellipse at 50% 85%,#006d52,#003126 75%)}
+html[lang="en"] .cover-tide img{clip-path:inset(40% 0 0)}
+html[lang="en"] .cover-tide .cover-copy{inset:2% 0 auto;color:#f8efcf}
+html[lang="en"] .cover-tide .cover-sub{color:#78f2b1}
+html[lang="en"] .cover-portrait{background:linear-gradient(#284322,#5c872d 53%,#ecb332)}
+html[lang="en"] .cover-portrait img{clip-path:inset(44% 0 0)}
+html[lang="en"] .cover-portrait .cover-copy{inset:2% 0 auto;color:#f7ffe5;-webkit-text-stroke:.025em #223a0b;paint-order:stroke fill}
+html[lang="en"] .cover-portrait .cover-sub{color:#ffe031}
+html[lang="en"] .cover-rattle{background:linear-gradient(#091536,#1a2763 65%,#ed9675)}
+html[lang="en"] .cover-rattle img{clip-path:inset(51% 0 0)}
+html[lang="en"] .cover-rattle .cover-copy{inset:3% 0 auto}
+html[lang="en"] .cover-rattle .cover-title{font-size:16cqw;letter-spacing:-.06em}
+html[lang="en"] .cover-rattle .cover-sub{order:-1;color:#fff18a;font-size:4.5cqw}
+html[lang="en"] .cover-parallel{background:radial-gradient(ellipse at 50% 75%,#6043ab,#111239 75%)}
+html[lang="en"] .cover-parallel img{clip-path:polygon(21% 35%,79% 35%,79% 62%,21% 62%)}
+html[lang="en"] .cover-parallel .cover-copy{inset:3% 0 auto}
+html[lang="en"] .cover-parallel .cover-title{font-size:10cqw}
+html[lang="en"] .cover-parallel .cover-sub{color:#ffe83a}
+html[lang="en"] .cover-parallel:after{content:"●   ●   ●";position:absolute;top:70%;left:19%;width:62%;border:1px solid #b2adff;border-radius:5px;background:#403078;color:#61f9ea;text-align:center;font-size:5cqw;letter-spacing:.4em;line-height:1.5}
+html[lang="en"] .cover-fun{background:linear-gradient(#46b8ec,#8cdced 60%,#1787c2)}
+html[lang="en"] .cover-fun img{clip-path:inset(0 0 0 48%)}
+html[lang="en"] .cover-fun .cover-copy{inset:14% 52% auto 2%;color:#fff;-webkit-text-stroke:.04em #193060;paint-order:stroke fill;transform:rotate(-5deg)}
+html[lang="en"] .cover-fun .cover-title{font-size:9cqw}
+html[lang="en"] .cover-fun .cover-sub{color:#ffe031;font-size:6cqw;line-height:1.05}
+html[lang="en"] .cover-a2v{background:linear-gradient(120deg,#003c45,#00799d 80%,#2abbdb)}
+html[lang="en"] .cover-a2v img{clip-path:polygon(52% 0,100% 0,100% 100%,65% 100%,65% 68%,52% 68%)}
+html[lang="en"] .cover-a2v .cover-copy{inset:23% 48% auto 4%;align-items:flex-start;text-align:left;font-style:italic}
+html[lang="en"] .cover-a2v .cover-title{font-size:11cqw}
+html[lang="en"] .cover-a2v .cover-sub{font-size:7cqw;color:#a4f1cf}
+html[lang="en"] .cover-studio{background:linear-gradient(135deg,#071947,#003ac0 60%,#03a9d3)}
+html[lang="en"] .cover-studio img{clip-path:polygon(54% 20%,100% 20%,100% 67%,54% 67%)}
+html[lang="en"] .cover-studio .cover-copy{inset:22% 44% auto 4%;align-items:flex-start;text-align:left;transform:rotate(-3deg)}
+html[lang="en"] .cover-studio .cover-title{font-size:9cqw;color:#60f3b3}
+html[lang="en"] .cover-studio .cover-sub{font-size:6cqw;color:#fff03e}
+html[lang="en"] #r-doc .r-game{container-type:inline-size}
+html[lang="en"] #r-doc .r-game>.cover-en{position:relative;inset:auto;width:100%;height:71pt;margin-bottom:4.5pt}
+html[lang="en"] #r-doc .r-game .r-play{z-index:3}
+</style><style>#app .mast nav{align-items:center}
+button[data-language],#zoom button[data-language],.fo-gamebar button[data-language]{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:38px;min-width:46px;
+  padding:0 4px;font:550 13px/1 var(--ui);letter-spacing:.035em;color:var(--accent);white-space:nowrap;
+  cursor:pointer;position:relative;z-index:2;touch-action:manipulation
+}
+button[data-language] svg{width:17px;height:17px;flex:none}
+button[data-language]:hover{filter:brightness(1.25)}
+button[data-language]:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.mast button[data-language]{margin-left:-.4em}
+button[data-language]::after{position:absolute;bottom:2px;left:4px;right:4px;height:1px;content:"";background:currentColor;opacity:.44}
+#zoom button[data-language]{position:absolute;top:-47px;left:0;width:auto;right:auto}
+.ue-heading>:first-child,.ue-log-top h3{flex:1}
+#ue-log .ue-log-top{gap:8px;z-index:1}
+#ue-theatre button[data-language],#ue-log button[data-language]{color:#ffb28d}
+#fo-game .fo-gamebar{grid-template-columns:auto minmax(0,1fr) auto auto;gap:clamp(8px,1.8vw,24px)}
+#fo-game .fo-gamebar b{text-align:center;line-height:1.15;text-wrap:balance}
+#fo-game .fo-gamebar button[data-language]{color:var(--tint)}
+.ledger-en,html[lang=en] #ue-log>img{display:none}
+html[lang=en] .ledger-en{display:block;color:#f6f6f6;padding:5%;font:400 clamp(13px,2dvh,19px)/1.48 var(--ui)}
+.ledger-en h4{font-size:1.3em;margin:0 0 .6em}
+.ledger-en p{margin:0 0 1.25em}
+.ledger-en table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.ledger-en th,.ledger-en td{text-align:left;padding:.82em 0;vertical-align:top}
+.ledger-en tbody th{font-weight:400;padding-right:.8em}
+.ledger-en td{white-space:nowrap}
+.ledger-en tbody tr{border-top:1px solid #fff2}
+html[lang=en] #ue-theatre h3{margin:0;letter-spacing:0}
+html[lang=en] #ue-theatre .ue-type{letter-spacing:.035em}
+html[lang=en] #ue-theatre .ue-buttons button{font-size:14px;line-height:1.25}
+html[lang=en] #ue-theatre .ue-source{position:static;min-height:36px;margin-top:4px}
+html[lang=en] #ue-theatre .ue-record p{line-height:1.48}
+html[lang=en] #ue-theatre .ue-caption{line-height:1.48}
+@media screen{
+html{scroll-padding-top:var(--bar)}
+#app.in-story .mast{position:sticky;top:0;background:linear-gradient(#030706fa,#030706ed 84%,#030706d9);z-index:5}
+#app.in-story .fo-case .fo-art{top:calc(var(--bar) + 14px)}
+#ue-theatre .ue-heading{position:sticky;top:0;z-index:2;background:#191b20}
+#ue-theatre{scroll-padding-top:78px}
+html[lang=en] #app .mast a,html[lang=en] #app .mast nav a{letter-spacing:.015em}
+html[lang=en] #app #matrixIdentity h1{font-size:clamp(36px,min(6.55vw,13.6dvh),144px);letter-spacing:-.045em;white-space:nowrap}
+html[lang=en] #app .preview h1{font-size:clamp(32px,min(5.4vw,9dvh),100px);letter-spacing:-.032em;line-height:1.05}
+html[lang=en] #app .preview p,html[lang=en] #app .disciplines{letter-spacing:0;text-wrap:balance;line-height:1.45}
+html[lang=en] #app :is(.story-title h2,.fo-heading h2,#chapters a,.fo-film-info h2,.fo-collection h1){letter-spacing:-.028em;line-height:1.05;text-wrap:balance}
+html[lang=en] #app .story-title h2{font-size:clamp(34px,4.7vw,88px)}
+html[lang=en] #app #chapters a{font-size:clamp(16px,min(2.12vw,3.95dvh),38px);gap:1.65vw;line-height:1.12}
+html[lang=en] #app #chapters a:after{flex-shrink:0}
+html[lang=en] #app #chapters time{flex-shrink:0}
+html[lang=en] #games .game :is(span,small){text-align:center;text-wrap:balance}
+html[lang=en] #games .games-grid{column-gap:12px}
+html[lang=en] #app .pager a,html[lang=en] #app .fo-pager a{text-wrap:balance;letter-spacing:0;white-space:normal;line-height:1.25}
+html[lang=en] #app .pager a:first-child,html[lang=en] #app .fo-pager a:first-child{text-align:left;justify-content:flex-start}
+html[lang=en] #app .pager a:last-child,html[lang=en] #app .fo-pager a:last-child{text-align:right;justify-content:flex-end}
+html[lang=en] #app .pager svg,html[lang=en] #app .fo-pager svg{flex-shrink:0}
+html[lang=en] #app #quying .q-strip a{display:block}
+html[lang=en] #app #quying .g-path .role-name{letter-spacing:0;text-wrap:balance}
+@media (max-aspect-ratio:118/100) and (min-height:441px),(max-width:459px){
+html[lang=en] #app #chapters a{font-size:clamp(15px,min(5vw,3.55dvh),30px);gap:4.2vw}
+}
+@media (min-width:460px) and (max-height:440px){
+html[lang=en] #app #chapters{width:45vw}
+html[lang=en] #app #chapters a{font-size:clamp(13px,min(2.3vw,4.1dvh),18px)}
+}
+@media (max-width:640px){
+html[lang=en] #app .pager:has(small),html[lang=en] #app .fo-pager{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px}
+html[lang=en] #app .pager:has(small) a:last-child,html[lang=en] #app .fo-pager a:last-child{grid-column:3}
+html[lang=en] #app .pager small,html[lang=en] #app .fo-pager .fo-all{position:static;transform:none}
+html[lang=en] #app #quying .g-head{display:grid;grid-template-columns:1fr auto;gap:4px}
+html[lang=en] #app #quying .g-step{grid-row:1/3;grid-column:2}
+html[lang=en] #app #quying .g-head h2{font-size:clamp(21px,5.65vw,28px);letter-spacing:0}
+html[lang=en] #app #quying .g-path .role-name{padding-right:15px;font-size:clamp(14px,3.85vw,16px)}
+}
+html[lang=en] #app :is(.role,.prose p,.g-body,.fo-lead,.fo-note,.fo-content p,.tools-built p,#tools p){letter-spacing:0;word-break:normal;text-align:left}
+html[lang=en] #app :is(.role,.prose p,.g-body p,.fo-lead,.fo-note,.fo-content p,.tools-built p,#tools p){line-height:1.52}
+html[lang=en] #work .fo-name{white-space:normal;line-height:1.16;text-wrap:balance;letter-spacing:0}
+html[lang=en] #work .fo-cover{display:flex;flex-direction:column;height:100%;min-width:0}
+html[lang=en] #work .fo-category{margin-top:auto;letter-spacing:0}
+html[lang=en] #work .work-actions>*{white-space:normal;text-align:center}
+html[lang=en] #work .fo-tile:has(.fo-chip) .fo-category{max-width:calc(100% - 4.1em)}
+html[lang=en] #work [data-key=coast]:has(.fo-chip) .fo-category{max-width:calc(100% - 6.7em)}
+html[lang=en] .fo-flip[data-label=Gameplay] .fo-frame{background:transparent;border:0}
+html[lang=en] .fo-flip[data-label=Gameplay] .fo-back{object-fit:contain}
+html[lang=en] #app .fo-heading h2,html[lang=en] #app .fo-film-info h2{font-size:clamp(32px,4.2vw,84px)}
+html[lang=en] #app .fo-content h3{letter-spacing:0}
+html[lang=en] #app .fo-graph text{letter-spacing:0}
+html[lang=en] #app .fo-collection h1{font-size:clamp(28px,4.3vw,78px)}
+html[lang=en] #app #home .preview[data-at="-1"] h1{font-size:clamp(40px,7vw,135px)}
+html[lang=en] .stage-list nav button:nth-child(4) .role-name:after{content:" (concurrent)"}
+@media (max-width:790px){
+#app .mast nav{gap:clamp(10px,3.2vw,17px)}
+#app .mast button[data-language]{margin-left:0;gap:4px;font-size:12px;min-width:35px;padding:0 1px}
+#app .mast button[data-language] svg{width:14px}
+html[lang=en] #app .mast a,html[lang=en] #app .mast nav a{font-size:13px;letter-spacing:0}
+html[lang=en] #app .mast .return{gap:5px}
+html[lang=en] #app.in-story .mast .brand{min-width:0;max-width:34%;text-align:left}
+html[lang=en] #app #matrixIdentity h1{font-size:clamp(36px,12vw,68px)}
+html[lang=en] #app #home .preview h1{font-size:clamp(28px,8vw,52px);white-space:normal}
+html[lang=en] #app #home .preview[data-at="-1"] h1{font-size:clamp(36px,11vw,68px)}
+html[lang=en] #app #matrixIdentity .disciplines,html[lang=en] #app #home .preview p{white-space:normal;font-size:clamp(13px,3.65vw,19px);line-height:1.55}
+html[lang=en] #app #work .work-actions{gap:10px}
+html[lang=en] #app #work .work-actions>*{padding-inline:6px;font-size:13px;line-height:1.25;gap:4px}
+html[lang=en] #ue-theatre h2{font-size:clamp(19px,5.6vw,25px)}
+html[lang=en] #ue-theatre .ue-buttons button{gap:5px;font-size:13px}
+html[lang=en] #ue-theatre .ue-type{font-size:10px}
+}
+@media (max-width:520px){
+#fo-game .fo-gamebar{padding-inline:10px;gap:8px}
+#fo-game .fo-gamebar button,#fo-game .fo-gamebar b{font-size:12px}
+#fo-game button[data-language] svg{display:none}
+#fo-game button[data-language]{min-width:28px}
+#fo-game-size{max-width:66px;text-align:right}
+html[lang=en] #app .mast .brand .return{white-space:normal}
+html[lang=en] #app #chapters a{white-space:normal;text-wrap:balance}
+}
+@media (max-width:379px){
+#app .mast button[data-language] svg{display:none}
+#app .mast nav{gap:10px}
+html[lang=en] #app .mast nav a{font-size:12px}
+html[lang=en] #app .mast .home-logo{font-size:10px}
+html[lang=en] #app .mast #mark{display:none}
+html[lang=en] #app #about .profile-actions{flex-wrap:wrap;gap:4px 16px}
+}
+}
+@media print {
+  html[lang="en"] #r-doc[lang="en"] .r-cap > span { display: none; }
+  html[lang="en"] #r-doc[lang="en"] .r-first { font-size: 9.5pt; line-height: 1.4; }
+  html[lang="en"] #r-doc[lang="en"] .r-mast { padding: 11pt 0 9pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-id { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 23pt; letter-spacing: normal; }
+  html[lang="en"] #r-doc[lang="en"] .r-focus { font-size: 10pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-highlights { font-size: 9.1pt; line-height: 1.4; padding: 6pt 0; }
+  html[lang="en"] #r-doc[lang="en"] .r-highlights a { font-size: 12pt; gap: 6pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-highlights small { font-size: 8pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-cap { font-size: 12pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-now { gap: 15pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-employer { font-size: 10pt; gap: 3pt 7pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-now .r-employer { font-size: 10.5pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-employer span, html[lang="en"] #r-doc[lang="en"] .r-employer time { font-size: 8.7pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-levels > div { grid-template-columns: 70pt repeat(4,minmax(0,1fr)); font-size: 8.2pt; line-height: 1.25; }
+  html[lang="en"] #r-doc[lang="en"] .r-levels strong { font-size: 8.2pt; line-height: 34pt; letter-spacing: normal; }
+  html[lang="en"] #r-doc[lang="en"] .r-levels > div:first-child time { font-size: 7.6pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-levels > div:last-child { grid-template-columns: 70pt 1fr 1fr; font-size: 8.2pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-levels > div:last-child strong { line-height: 25pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-levels > div:last-child time { font-size: 7.8pt; margin-right: 4pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-cols > div { gap: 5pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-label { font-size: 9.6pt; margin-bottom: 2pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-topic p + p { margin-top: 2pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-hero, html[lang="en"] #r-doc[lang="en"] .r-early { padding-top: 6pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-hero .r-employer { margin-bottom: 3pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-hero p { margin-top: 1pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-edu { padding-top: 6pt; font-size: 9pt; line-height: 1.45; grid-template-columns: 42% 58%; }
+  html[lang="en"] #r-doc[lang="en"] .r-degree { font-size: 9.4pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-degree time { font-size: 8pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-edu .r-cap { font-size: 11pt; margin-bottom: 3pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-skills b { width: 75pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-foot { font-size: 8pt; padding-top: 5pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-second { font-size: 9pt; line-height: 1.4; }
+  html[lang="en"] #r-doc[lang="en"] .r-book .r-cap { font-size: 18pt; letter-spacing: normal; white-space: nowrap; }
+  html[lang="en"] #r-doc[lang="en"] .r-book > span { white-space: nowrap; font-size: 9pt; letter-spacing: normal; }
+  html[lang="en"] #r-doc[lang="en"] .r-qr + .r-qr { margin-left: 10pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-qr img { width: 50pt; height: 50pt; }
+  html[lang="en"] #r-doc[lang="en"] .r-ue { font-size: 9.3pt; line-height: 1.4; }
+  html[lang="en"] #r-doc[lang="en"] .r-pstack { font-size: 9pt; line-height: 1.35; }
+  html[lang="en"] #r-doc[lang="en"] .r-movies p, html[lang="en"] #r-doc[lang="en"] .r-gallery p { font-size: 8.5pt; line-height: 1.35; }
+  html[lang="en"] #r-doc[lang="en"] .r-game .r-play { top: 76pt; bottom: auto; }
+  html[lang="en"] #r-doc[lang="en"] .r-game strong { display: block; }
+  html[lang="en"] #r-doc[lang="en"] .r-tools > div { font-size: 8.8pt; line-height: 1.35; padding: 4pt 0; }
+}
+</style>
+</head>
 <body class="night">
 <svg width="0" height="0" style="position:absolute;visibility:hidden" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <symbol id="left" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></symbol>
@@ -2309,7 +2534,8 @@ font:650 clamp(23px,2.02vw,37px)/1.12 var(--ui);letter-spacing:-.063em;color:#f1
  <svg id="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" aria-hidden="true"><rect x="2.75" y="4.75" width="18.5" height="16.5" rx="3"/><path d="M7.5 2.5V7M16.5 2.5V7M3 10.25h18"/><circle cx="8" cy="15.5" r="1.65" stroke="none" fill="var(--accent)"/></svg>
  <span class="home-logo">2018<span class="brand-sep"></span>至今</span><span class="return"><svg class="ic"><use href="#left"/></svg><span id="fo-parent">时间线</span></span>
 </a>
-<nav aria-label="个人导航"><a href="#work">作品</a><a href="#videos">视频</a><a href="#about">关于我</a></nav>
+<nav aria-label="个人导航"><a href="#work">作品</a><a href="#videos">视频</a><a href="#about">关于我</a><button type="button" data-language aria-label="切换到英文" title="切换到英文">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.3" ry="9.4"/><path d="M3 12h18"/></svg><b lang="en">EN</b></button></nav>
 </header>
 <main>
 <section id="home" class="view is-here" aria-label="郑一剑的经历时间线">
@@ -2583,15 +2809,15 @@ font:650 clamp(23px,2.02vw,37px)/1.12 var(--ui);letter-spacing:-.063em;color:#f1
 <section id="videos" tabindex="-1" class="view folio" aria-label="B 站项目视频" hidden>
 <header class="films-top"><div><div class="films-tag">BILIBILI　/　09</div><h1>项目视频</h1></div><a href="https://space.bilibili.com/9338883" target="_blank" rel="noopener noreferrer">B 站空间 <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></header>
 <nav class="films-grid" aria-label="九个项目的公开演示，点击视频在 B 站观看">
-<a class="film-card" data-video="binary" href="https://www.bilibili.com/video/BV1AoUpzVEen/" target="_blank" rel="noopener noreferrer" title="我做了个游戏，用 0 和 1 教机器替我打工｜《我？AI？》" aria-label="我？AI？，在 B 站观看，我做了个游戏，用 0 和 1 教机器替我打工｜《我？AI？》，01:01"><span class="film-art"><img loading="lazy" src="assets/613cc14d14195c04.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
- <span class="film-label"><strong>我？AI？</strong><small>叙事增量游戏</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">我做了个游戏，用 0 和 1 教机器替我打工｜《我？AI？》</span></a><a class="film-card" data-video="count" href="https://www.bilibili.com/video/BV1AoUpzVEqy/" target="_blank" rel="noopener noreferrer" title="我做了个点钞小游戏，点到第 498 张就卡钞了｜《点钞机别停》" aria-label="点钞机别停，在 B 站观看，我做了个点钞小游戏，点到第 498 张就卡钞了｜《点钞机别停》，01:01"><span class="film-art"><img loading="lazy" src="assets/29173b58089460b4.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
- <span class="film-label"><strong>点钞机别停</strong><small>模拟经营游戏</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">我做了个点钞小游戏，点到第 498 张就卡钞了｜《点钞机别停》</span></a><a class="film-card" data-video="tide" href="https://www.bilibili.com/video/BV1PoUpzVEVF/" target="_blank" rel="noopener noreferrer" title="我做了一款用墨滴打仗的游戏｜《液体战争》1 分钟实机演示" aria-label="液体战争，在 B 站观看，我做了一款用墨滴打仗的游戏｜《液体战争》1 分钟实机演示，01:01"><span class="film-art"><img loading="lazy" src="assets/2cec6c2c17a0dd56.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
- <span class="film-label"><strong>液体战争</strong><small>即时策略游戏</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">我做了一款用墨滴打仗的游戏｜《液体战争》1 分钟实机演示</span></a><a class="film-card" data-video="portrait" href="https://www.bilibili.com/video/BV1rFUWz3Eow/" target="_blank" rel="noopener noreferrer" title="我给一家小饭馆配了32座工厂｜《韭葱工厂》扩张篇" aria-label="韭葱工厂 · 扩张篇，在 B 站观看，我给一家小饭馆配了32座工厂｜《韭葱工厂》扩张篇，01:04"><span class="film-art"><img loading="lazy" src="assets/200b945ffb640d4b.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:04</span></span>
- <span class="film-label"><strong>韭葱工厂 · 扩张篇</strong><small>竖屏适配</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">我给一家小饭馆配了32座工厂｜《韭葱工厂》扩张篇</span></a><a class="film-card" data-video="rattle" href="https://www.bilibili.com/video/BV1AoUpzVEh3/" target="_blank" rel="noopener noreferrer" title="Mac 菜单栏太挤了，我用新编程语言 Rattle 做了个小托盘" aria-label="RattleFold，在 B 站观看，Mac 菜单栏太挤了，我用新编程语言 Rattle 做了个小托盘，01:01"><span class="film-art"><img loading="lazy" src="assets/bcfcebf64565aa37.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
- <span class="film-label"><strong>RattleFold</strong><small>Mac 菜单栏工具</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">Mac 菜单栏太挤了，我用新编程语言 Rattle 做了个小托盘</span></a><a class="film-card" data-video="parallel" href="https://www.bilibili.com/video/BV1TUUpzUES5/" target="_blank" rel="noopener noreferrer" title="Codex 会话太多，先看哪个？我给自己做了个本地任务看板｜Parallel" aria-label="Parallel，在 B 站观看，Codex 会话太多，先看哪个？我给自己做了个本地任务看板｜Parallel，01:01"><span class="film-art"><img loading="lazy" src="assets/03b4ddca4d130c65.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
- <span class="film-label"><strong>Parallel</strong><small>Codex 任务看板</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">Codex 会话太多，先看哪个？我给自己做了个本地任务看板｜Parallel</span></a><a class="film-card" data-video="fun" href="https://www.bilibili.com/video/BV1NQUpz2E6U/" target="_blank" rel="noopener noreferrer" title="FunDesk：桌面小鸭与弹球互动｜桌面宠物项目介绍" aria-label="FunDesk，在 B 站观看，FunDesk：桌面小鸭与弹球互动｜桌面宠物项目介绍，01:07"><span class="film-art"><img loading="lazy" src="assets/842bce4c3c36b531.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:07</span></span>
- <span class="film-label"><strong>FunDesk</strong><small>桌面宠物</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">FunDesk：桌面小鸭与弹球互动｜桌面宠物项目介绍</span></a><a class="film-card" data-video="a2v" href="https://www.bilibili.com/video/BV12iUxzWEqj/" target="_blank" rel="noopener noreferrer" title="我做了一个 Codex 视频工作流！从脚本到 3D 短片，1 分钟看懂 A2V" aria-label="A2V，在 B 站观看，我做了一个 Codex 视频工作流！从脚本到 3D 短片，1 分钟看懂 A2V，01:01"><span class="film-art"><img loading="lazy" src="assets/57442265956435ac.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
- <span class="film-label"><strong>A2V</strong><small>视频制作工作流</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">我做了一个 Codex 视频工作流！从脚本到 3D 短片，1 分钟看懂 A2V</span></a><a class="film-card" data-video="studio" href="https://www.bilibili.com/video/BV1KiUxzsE9C/" target="_blank" rel="noopener noreferrer" title="我给 GitHub 上的 B 站投稿工具加了个字幕开关，还开源了本地版！" aria-label="YT2Bili，在 B 站观看，我给 GitHub 上的 B 站投稿工具加了个字幕开关，还开源了本地版！，01:04"><span class="film-art"><img loading="lazy" src="assets/f945c740cca9c972.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:04</span></span>
+<a class="film-card" data-video="binary" href="https://www.bilibili.com/video/BV1AoUpzVEen/" target="_blank" rel="noopener noreferrer" title="我做了个游戏，用 0 和 1 教机器替我打工｜《我？AI？》" aria-label="我？AI？，在 B 站观看，我做了个游戏，用 0 和 1 教机器替我打工｜《我？AI？》，01:01"><span class="film-art"><span class="cover-en cover-binary" aria-hidden="true"><img loading="lazy" src="assets/613cc14d14195c04.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="cover-copy"><span class="cover-title">ME? AI?</span><span class="cover-sub">TRAIN WITH 0 &amp; 1</span></span></span><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
+ <span class="film-label"><strong>我？AI？</strong><small>叙事增量游戏</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">我做了个游戏，用 0 和 1 教机器替我打工｜《我？AI？》</span></a><a class="film-card" data-video="count" href="https://www.bilibili.com/video/BV1AoUpzVEqy/" target="_blank" rel="noopener noreferrer" title="我做了个点钞小游戏，点到第 498 张就卡钞了｜《点钞机别停》" aria-label="点钞机别停，在 B 站观看，我做了个点钞小游戏，点到第 498 张就卡钞了｜《点钞机别停》，01:01"><span class="film-art"><span class="cover-en cover-count" aria-hidden="true"><img loading="lazy" src="assets/29173b58089460b4.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="cover-copy"><span class="cover-title">KEEP COUNTING</span><span class="cover-sub">JAMMED AT 498!</span></span></span><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
+ <span class="film-label"><strong>点钞机别停</strong><small>模拟经营游戏</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">我做了个点钞小游戏，点到第 498 张就卡钞了｜《点钞机别停》</span></a><a class="film-card" data-video="tide" href="https://www.bilibili.com/video/BV1PoUpzVEVF/" target="_blank" rel="noopener noreferrer" title="我做了一款用墨滴打仗的游戏｜《液体战争》1 分钟实机演示" aria-label="液体战争，在 B 站观看，我做了一款用墨滴打仗的游戏｜《液体战争》1 分钟实机演示，01:01"><span class="film-art"><span class="cover-en cover-tide" aria-hidden="true"><img loading="lazy" src="assets/2cec6c2c17a0dd56.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="cover-copy"><span class="cover-title">LIQUID WAR</span><span class="cover-sub">FLANK AND SURROUND</span></span></span><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
+ <span class="film-label"><strong>液体战争</strong><small>即时策略游戏</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">我做了一款用墨滴打仗的游戏｜《液体战争》1 分钟实机演示</span></a><a class="film-card" data-video="portrait" href="https://www.bilibili.com/video/BV1rFUWz3Eow/" target="_blank" rel="noopener noreferrer" title="我给一家小饭馆配了32座工厂｜《韭葱工厂》扩张篇" aria-label="韭葱工厂 · 扩张篇，在 B 站观看，我给一家小饭馆配了32座工厂｜《韭葱工厂》扩张篇，01:04"><span class="film-art"><span class="cover-en cover-portrait" aria-hidden="true"><img loading="lazy" src="assets/200b945ffb640d4b.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="cover-copy"><span class="cover-title">LEEK FACTORY</span><span class="cover-sub">EXPANDED TO 32!</span></span></span><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:04</span></span>
+ <span class="film-label"><strong>韭葱工厂 · 扩张篇</strong><small>竖屏适配</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">我给一家小饭馆配了32座工厂｜《韭葱工厂》扩张篇</span></a><a class="film-card" data-video="rattle" href="https://www.bilibili.com/video/BV1AoUpzVEh3/" target="_blank" rel="noopener noreferrer" title="Mac 菜单栏太挤了，我用新编程语言 Rattle 做了个小托盘" aria-label="RattleFold，在 B 站观看，Mac 菜单栏太挤了，我用新编程语言 Rattle 做了个小托盘，01:01"><span class="film-art"><span class="cover-en cover-rattle" aria-hidden="true"><img loading="lazy" src="assets/bcfcebf64565aa37.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="cover-copy"><span class="cover-title">RATTLE</span><span class="cover-sub">A NEW LANGUAGE</span></span></span><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
+ <span class="film-label"><strong>RattleFold</strong><small>Mac 菜单栏工具</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">Mac 菜单栏太挤了，我用新编程语言 Rattle 做了个小托盘</span></a><a class="film-card" data-video="parallel" href="https://www.bilibili.com/video/BV1TUUpzUES5/" target="_blank" rel="noopener noreferrer" title="Codex 会话太多，先看哪个？我给自己做了个本地任务看板｜Parallel" aria-label="Parallel，在 B 站观看，Codex 会话太多，先看哪个？我给自己做了个本地任务看板｜Parallel，01:01"><span class="film-art"><span class="cover-en cover-parallel" aria-hidden="true"><img loading="lazy" src="assets/03b4ddca4d130c65.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="cover-copy"><span class="cover-title">PARALLEL</span><span class="cover-sub">CODEX TASK BOARD</span></span></span><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
+ <span class="film-label"><strong>Parallel</strong><small>Codex 任务看板</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">Codex 会话太多，先看哪个？我给自己做了个本地任务看板｜Parallel</span></a><a class="film-card" data-video="fun" href="https://www.bilibili.com/video/BV1NQUpz2E6U/" target="_blank" rel="noopener noreferrer" title="FunDesk：桌面小鸭与弹球互动｜桌面宠物项目介绍" aria-label="FunDesk，在 B 站观看，FunDesk：桌面小鸭与弹球互动｜桌面宠物项目介绍，01:07"><span class="film-art"><span class="cover-en cover-fun" aria-hidden="true"><img loading="lazy" src="assets/842bce4c3c36b531.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="cover-copy"><span class="cover-title">FunDesk</span><span class="cover-sub">YOUR DESKTOP DUCK</span></span></span><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:07</span></span>
+ <span class="film-label"><strong>FunDesk</strong><small>桌面宠物</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">FunDesk：桌面小鸭与弹球互动｜桌面宠物项目介绍</span></a><a class="film-card" data-video="a2v" href="https://www.bilibili.com/video/BV12iUxzWEqj/" target="_blank" rel="noopener noreferrer" title="我做了一个 Codex 视频工作流！从脚本到 3D 短片，1 分钟看懂 A2V" aria-label="A2V，在 B 站观看，我做了一个 Codex 视频工作流！从脚本到 3D 短片，1 分钟看懂 A2V，01:01"><span class="film-art"><span class="cover-en cover-a2v" aria-hidden="true"><img loading="lazy" src="assets/57442265956435ac.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="cover-copy"><span class="cover-title">A2V</span><span class="cover-sub">SCRIPT TO 3D FILM</span></span></span><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:01</span></span>
+ <span class="film-label"><strong>A2V</strong><small>视频制作工作流</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">我做了一个 Codex 视频工作流！从脚本到 3D 短片，1 分钟看懂 A2V</span></a><a class="film-card" data-video="studio" href="https://www.bilibili.com/video/BV1KiUxzsE9C/" target="_blank" rel="noopener noreferrer" title="我给 GitHub 上的 B 站投稿工具加了个字幕开关，还开源了本地版！" aria-label="YT2Bili，在 B 站观看，我给 GitHub 上的 B 站投稿工具加了个字幕开关，还开源了本地版！，01:04"><span class="film-art"><span class="cover-en cover-studio" aria-hidden="true"><img loading="lazy" src="assets/f945c740cca9c972.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span class="cover-copy"><span class="cover-title">YT2Bili</span><span class="cover-sub">SUBTITLES, MADE LOCAL</span></span></span><span class="film-time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 3.5 20 12 5 20.5Z"/></svg>01:04</span></span>
  <span class="film-label"><strong>YT2Bili</strong><small>ytb2bilibili-auto</small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span><span class="film-title">我给 GitHub 上的 B 站投稿工具加了个字幕开关，还开源了本地版！</span></a>
 </nav><footer class="film-band"><a href="#work"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg>个人作品选集</a><span>点击封面或标题，在 B 站观看</span></footer></section>
 <section id="case-binary" class="view folio fo-case" style="--tint:#93edc6" tabindex="-1" aria-labelledby="heading-binary" hidden>
@@ -2717,7 +2943,8 @@ font:650 clamp(23px,2.02vw,37px)/1.12 var(--ui);letter-spacing:-.063em;color:#f1
 
 </main>
 </div>
-<dialog id="zoom"><button aria-label="关闭大图"><svg class="ic"><use href="#close"/></svg></button><img loading="lazy" decoding="async" alt=""><span></span></dialog>
+<dialog id="zoom"><button aria-label="关闭大图"><svg class="ic"><use href="#close"/></svg></button><img loading="lazy" decoding="async" alt=""><span></span><button type="button" data-language aria-label="切换到英文" title="切换到英文">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.3" ry="9.4"/><path d="M3 12h18"/></svg><b lang="en">EN</b></button></dialog>
 <div id="wipe" aria-hidden="true"></div>
 <section id="r-doc" lang="zh-CN"><div class="r-page r-first r-02A" id="r-resume"><div class="r-mast"><img alt="郑一剑" class="r-face" src="assets/88670e4168b9f9c3.jpg"><div class="r-id">郑一剑</div>
     <div class="r-focus">UE5 游戏视频制作 / 试玩广告开发 / AI 生产工具研发</div><div class="r-contact"><span>北京</span><a href="https://andyzyj.github.io/resume/">andyzyj.github.io/resume/</a></div></div><div class="r-highlights">
@@ -2753,11 +2980,157 @@ font:650 clamp(23px,2.02vw,37px)/1.12 var(--ui);letter-spacing:-.063em;color:#f1
     <div class="r-scope">60 项技能<span>/</span>22 套工作流程</div></div>
     <p>将开源工作流封装为 Codex 插件。为并行任务划分各代理可修改的文件，避免互相覆盖。关键改动由未参与开发的代理独立复核，再由主代理按实际使用流程验收。</p></div>
     <div class="r-scene"><div class="r-cap">三维影像<span lang="en">3D FILMS</span></div><div class="r-movies"><div><a class="r-poster" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=955oRfxKVb0"><img loading="lazy" src="assets/dfaf0139833de5ac.avif" alt="GTA 6 预告片重建 · YouTube 4K60"></a><div><a class="r-video " target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=955oRfxKVb0"><span class="r-play"></span>GTA 6 预告片重建 <small>YouTube ↗</small></a><p>将约 90 秒的预告片拆成 <b>49 个镜头</b>，用 Three.js 逐镜重建场景、光照和相机运动。<a class="r-mini" target="_blank" rel="noopener noreferrer" href="https://github.com/Andyzyj/coastal-cinematics">GitHub 源码 ↗</a></p></div></div><div><a class="r-poster" target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1pw41177HD/"><img loading="lazy" src="assets/811180a4e31d1693.avif" alt="Tesla Model X · UE5 汽车三维渲染"></a><div><a class="r-video " target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1pw41177HD/"><span class="r-play"></span>Tesla Model X · UE5</a><p>用 UE5 渲染汽车短片。镜头贴近轮毂，金属表面映出天光，车身轮廓逐渐虚化。</p></div></div></div></div>
-    <div class="r-games"><div class="r-cap">游戏与交互<span lang="en">GAMES</span></div><div class="r-gallery"><div><a class="r-video r-game" target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1AoUpzVEqy/"><span class="r-play"></span><img loading="lazy" src="assets/29173b58089460b4.webp" alt=""><strong>点钞机别停</strong></a><p>点钞越快，进纸声越密。机温达到 80°C 时，机身抖动并自动降速。</p></div><div><a class="r-video r-game" target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1AoUpzVEen/"><span class="r-play"></span><img loading="lazy" src="assets/613cc14d14195c04.webp" alt=""><strong>我？AI？</strong></a><p>用 0 和 1 示范规则，让灯阵接手生产。32 张工单通向两个结局。</p></div><div><a class="r-video r-game" target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1PoUpzVEVF/"><span class="r-play"></span><img loading="lazy" src="assets/2cec6c2c17a0dd56.webp" alt=""><strong>液体战争</strong></a><p>用手势引导墨潮，分兵包夹对手。含 20 关战役和局域网对抗。</p></div><div><a class="r-video r-game" target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1rFUWz3Eow/"><span class="r-play"></span><img loading="lazy" src="assets/200b945ffb640d4b.webp" alt=""><strong>韭葱工厂 · 扩张篇</strong></a><p>负责原作网页版的竖屏适配与简体中文界面，常用操作移至底栏。</p></div></div></div>
+    <div class="r-games"><div class="r-cap">游戏与交互<span lang="en">GAMES</span></div><div class="r-gallery"><div><a class="r-video r-game" target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1AoUpzVEqy/"><span class="r-play"></span><span class="cover-en cover-count" aria-hidden="true"><img loading="lazy" src="assets/29173b58089460b4.webp" alt=""><span class="cover-copy"><span class="cover-title">KEEP COUNTING</span><span class="cover-sub">JAMMED AT 498!</span></span></span><strong>点钞机别停</strong></a><p>点钞越快，进纸声越密。机温达到 80°C 时，机身抖动并自动降速。</p></div><div><a class="r-video r-game" target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1AoUpzVEen/"><span class="r-play"></span><span class="cover-en cover-binary" aria-hidden="true"><img loading="lazy" src="assets/613cc14d14195c04.webp" alt=""><span class="cover-copy"><span class="cover-title">ME? AI?</span><span class="cover-sub">TRAIN WITH 0 &amp; 1</span></span></span><strong>我？AI？</strong></a><p>用 0 和 1 示范规则，让灯阵接手生产。32 张工单通向两个结局。</p></div><div><a class="r-video r-game" target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1PoUpzVEVF/"><span class="r-play"></span><span class="cover-en cover-tide" aria-hidden="true"><img loading="lazy" src="assets/2cec6c2c17a0dd56.webp" alt=""><span class="cover-copy"><span class="cover-title">LIQUID WAR</span><span class="cover-sub">FLANK AND SURROUND</span></span></span><strong>液体战争</strong></a><p>用手势引导墨潮，分兵包夹对手。含 20 关战役和局域网对抗。</p></div><div><a class="r-video r-game" target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1rFUWz3Eow/"><span class="r-play"></span><span class="cover-en cover-portrait" aria-hidden="true"><img loading="lazy" src="assets/200b945ffb640d4b.webp" alt=""><span class="cover-copy"><span class="cover-title">LEEK FACTORY</span><span class="cover-sub">EXPANDED TO 32!</span></span></span><strong>韭葱工厂 · 扩张篇</strong></a><p>负责原作网页版的竖屏适配与简体中文界面，常用操作移至底栏。</p></div></div></div>
     <div class="r-creative"><div class="r-cap">创作与效率工具<span lang="en">TOOLS</span></div><div class="r-tools"><div><div><strong>Pulseable</strong></div><p>自主开发 3D 试玩广告平台。创作者可用 AI 修改工程，在可视化编辑器中调整场景、即时试玩，并导出能独立运行的 HTML。</p></div><div><div><a class="r-video " target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1xmUrzwEFB/"><span class="r-play"></span>MicBar</a> <a class="r-mini" target="_blank" rel="noopener noreferrer" href="https://andyzyj.github.io/MicBar/">在线试麦 ↗</a></div><p>开发麦克风输入监测工具。桌面音量条在安静 3 秒后可自动变淡，有声音时恢复显示。发布 Windows、macOS、Linux 和 Web 版。</p></div><div><div><a class="r-video " target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1TUUpzUES5/"><span class="r-play"></span>Parallel</a> <a class="r-mini" target="_blank" rel="noopener noreferrer" href="https://github.com/Andyzyj/Parallel">GitHub ↗</a></div><p>开发 Codex 任务看板。把多台电脑上的会话关联到同一张任务卡，合并重复记录，预览最新进展，拖动卡片更新任务状态。</p></div><div><div><a class="r-video " target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1KiUxzsE9C/"><span class="r-play"></span>YT2Bili（Y2A）</a><small>ytb2bilibili-auto</small></div><p>选定 Whisper large-v3-turbo，在 Codex 协助下用 MLX 将语音转写服务部署到 Mac 并接入平台。用 DeepSeek 翻译、润色字幕，交给 FFmpeg 压制。</p></div></div>
     <div class="r-more"><span>更多作品</span><a class="r-video " target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV12iUxzWEqj/"><span class="r-play"></span>A2V · 视频制作工作流</a><a class="r-video " target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1AoUpzVEh3/"><span class="r-play"></span>RattleFold · 菜单栏工具</a><a class="r-video " target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1NQUpz2E6U/"><span class="r-play"></span>FunDesk · 桌面互动</a></div></div>
     <div class="r-foot"><span class="r-attach">在交互简历的「作品选集」中打开「UE5 广告实录」，查看视频和制作记录</span><a href="#r-resume">←　返回简历</a><strong>02 <i>/</i> 02</strong></div></div></section><noscript><style>#app{display:none!important}#r-doc{display:block}</style></noscript>
-<div hidden translate="no"><div id="asset-0">assets/be56c98e243d0ead.avif</div><div id="asset-1">assets/c0d5a2d2627bba17.avif</div><div id="asset-2">assets/85920a9f808828b3.avif</div><div id="asset-3">assets/8cb237986a824459.avif</div><div id="asset-4">assets/3f5805eb5ce530b9.avif</div><div id="asset-5">assets/dbada24cf7deee46.avif</div><div id="asset-6">assets/a58b5768c2ee2cc9.avif</div><div id="asset-7">assets/7baa27fa99ebddbf.webp</div><div id="asset-8">assets/61c0243e806dc9a8.webp</div><div id="asset-9">assets/361a71a6145ce6b6.webp</div><div id="asset-10">assets/3dcb9bd85e0641a0.webp</div><div id="asset-11">assets/7b4d4af6782a23c5.webp</div><div id="asset-12">assets/622bbcaa1536d3d1.webp</div><div id="asset-13">assets/574f711f1b20bd92.webp</div><div id="asset-14">assets/5931f4ba6fc7da77.webp</div><div id="asset-15">assets/f0df6e968971f842.webp</div><div id="asset-16">assets/6ed3fc9b6420c066.webp</div><div id="asset-17">data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iMTIwMCIgdmlld0JveD0iMCAwIDQwMCA2MDAiPjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNjAwIiBmaWxsPSIjZWY1OTNiIi8+PHBhdGggZD0iTTAgNDh2MTQiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0xMCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMjAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTMwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik00MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNNTAgNDh2MTQiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik02MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNNzAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTgwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik05MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMTAwIDQ4djE0IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMTEwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0xMjAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTEzMCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMTQwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0xNTAgNDh2MTQiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0xNjAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTE3MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMTgwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0xOTAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTIwMCA0OHYxNCIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTIxMCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMjIwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0yMzAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTI0MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMjUwIDQ4djE0IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMjYwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0yNzAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTI4MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMjkwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0zMDAgNDh2MTQiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0zMTAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTMyMCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMzMwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0zNDAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTM1MCA0OHYxNCIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTM2MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMzcwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0zODAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTM5MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNNDAwIDQ4djE0IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMCAxOTZoMjI2djM0SDBtMjQ4LTM0aDE1MnYzNEgyNDhNMCAzNzhoOTJ2MzRIMG0xMTAtMzRoMjEwdjM0SDExMG0yMjYtMzRoNjR2MzRIMzM2IiBmaWxsPSIjZmZlM2NlIi8+PHBhdGggZD0iTTAgMjk3LjV2NS4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTQgMjkxLjR2MTcuMyIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik04IDI3OS4xdjQxLjgiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTIgMjcxLjB2NTguMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0xNiAyNzIuNHY1NS4zIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIwIDI4MS4ydjM3LjciIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjQgMjkwLjl2MTguMiIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yOCAyOTYuNXY3LjAiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzIgMjk3LjR2NS4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM2IDI5Ni40djcuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik00MCAyOTYuMnY3LjciIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNDQgMjk2Ljl2Ni4xIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTQ4IDI5Ny41djUuMCIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik01MiAyOTcuM3Y1LjUiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNTYgMjk3LjB2Ni4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTYwIDI5Ny40djUuMyIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik02NCAyOTcuMnY1LjYiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNjggMjk0LjF2MTEuOSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik03MiAyODcuMHYyNi4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTc2IDI3OC45djQyLjIiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNODAgMjc1LjR2NDkuMyIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik04NCAyNzkuOXY0MC4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTg4IDI5MC4wdjIwLjAiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNOTIgMjk3LjJ2NS42IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTk2IDI5My4zdjEzLjMiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTAwIDI3Ny4zdjQ1LjQiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTA0IDI1Ny41djg0LjkiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTA4IDI0Ni42djEwNi43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTExMiAyNTIuMnY5NS41IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTExNiAyNzAuOXY1OC4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTEyMCAyOTAuMXYxOS43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTEyNCAyOTcuNXY1LjAiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTI4IDI4OS4zdjIxLjQiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTMyIDI3My4wdjU0LjEiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTM2IDI2MC44djc4LjUiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTQwIDI2MC44djc4LjMiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTQ0IDI3Mi4ydjU1LjciIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTQ4IDI4Ni42djI2LjkiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTUyIDI5NS44djguNCIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0xNTYgMjk3LjJ2NS42IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE2MCAyOTQuMXYxMS43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE2NCAyOTEuNnYxNi44IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE2OCAyOTIuMXYxNS44IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE3MiAyOTQuNnYxMC44IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE3NiAyOTYuN3Y2LjYiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTgwIDI5Ny41djUuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0xODQgMjk3LjV2NS4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE4OCAyOTcuNHY1LjEiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTkyIDI5Ni41djYuOSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0xOTYgMjkzLjV2MTIuOSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMDAgMjg5LjB2MjIuMCIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMDQgMjg1Ljl2MjguMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMDggMjg3LjR2MjUuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMTIgMjkzLjB2MTQuMCIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMTYgMjk3LjR2NS4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIyMCAyOTQuMHYxMi4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIyNCAyODAuOHYzOC4zIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIyOCAyNjMuNnY3Mi43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIzMiAyNTMuMHY5My45IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIzNiAyNTYuOHY4Ni40IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI0MCAyNzMuMXY1My45IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI0NCAyOTAuOHYxOC4zIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI0OCAyOTcuNHY1LjIiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjUyIDI4Ny44djI0LjQiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjU2IDI2OC42djYyLjgiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjYwIDI1My4wdjkzLjkiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjY0IDI1MS42djk2LjkiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjY4IDI2NC41djcxLjEiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjcyIDI4Mi43djM0LjYiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjc2IDI5NS4ydjkuNSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yODAgMjk2Ljl2Ni4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI4NCAyOTAuOHYxOC40IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI4OCAyODQuNHYzMS4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI5MiAyODMuMnYzMy42IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI5NiAyODcuMnYyNS42IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMwMCAyOTIuN3YxNC41IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMwNCAyOTYuNHY3LjMiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzA4IDI5Ny41djUuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zMTIgMjk3LjV2NS4xIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMxNiAyOTcuNXY1LjAiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzIwIDI5Ny4xdjUuNyIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zMjQgMjk1Ljd2OC43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMyOCAyOTMuOHYxMi41IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMzMiAyOTMuNHYxMy4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMzNiAyOTUuNHY5LjIiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzQwIDI5Ny41djUuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zNDQgMjk1LjF2OS44IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM0OCAyODUuN3YyOC41IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM1MiAyNzIuNXY1NS4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM1NiAyNjMuMnY3My42IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM2MCAyNjQuOXY3MC4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM2NCAyNzcuNHY0NS4xIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM2OCAyOTIuMXYxNS43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM3MiAyOTcuM3Y1LjMiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzc2IDI4Ny4ydjI1LjYiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzgwIDI2Ni45djY2LjIiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzg0IDI0OS40djEwMS4xIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM4OCAyNDYuNHYxMDcuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zOTIgMjU5Ljd2ODAuNiIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zOTYgMjgwLjJ2MzkuNiIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yNDQgMTA3VjUxMCIgc3Ryb2tlPSIjMjQxNzE0IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMzMgMTA0aDIybC0xMSAxOFoiIGZpbGw9IiMyNDE3MTQiLz48dGV4dCB4PSI0NyIgeT0iNTI4IiBmb250LXNpemU9IjcyIiBmaWxsPSIjZmZmM2RkIiBsZXR0ZXItc3BhY2luZz0iLTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtZmFtaWx5PSItYXBwbGUtc3lzdGVtLEJsaW5rTWFjU3lzdGVtRm9udCxIZWx2ZXRpY2EgTmV1ZSxBcmlhbCxzYW5zLXNlcmlmIj5DQzwvdGV4dD48L3N2Zz4=</div><div id="asset-18">assets/dfaf0139833de5ac.avif</div><div id="asset-19">assets/811180a4e31d1693.avif</div><div id="asset-20">assets/61a21155f479bff5.webp</div></div><script>'use strict';
+<div hidden translate="no"><div id="asset-0">assets/be56c98e243d0ead.avif</div><div id="asset-1">assets/c0d5a2d2627bba17.avif</div><div id="asset-2">assets/85920a9f808828b3.avif</div><div id="asset-3">assets/8cb237986a824459.avif</div><div id="asset-4">assets/3f5805eb5ce530b9.avif</div><div id="asset-5">assets/dbada24cf7deee46.avif</div><div id="asset-6">assets/a58b5768c2ee2cc9.avif</div><div id="asset-7">assets/7baa27fa99ebddbf.webp</div><div id="asset-8">assets/61c0243e806dc9a8.webp</div><div id="asset-9">assets/361a71a6145ce6b6.webp</div><div id="asset-10">assets/3dcb9bd85e0641a0.webp</div><div id="asset-11">assets/7b4d4af6782a23c5.webp</div><div id="asset-12">assets/622bbcaa1536d3d1.webp</div><div id="asset-en-13">assets/6535dc0c717af6cd.webp</div><div id="asset-13">assets/574f711f1b20bd92.webp</div><div id="asset-en-14">assets/65ea4580fdce7be6.webp</div><div id="asset-14">assets/5931f4ba6fc7da77.webp</div><div id="asset-en-15">assets/11a6adc5b2f91b74.webp</div><div id="asset-15">assets/f0df6e968971f842.webp</div><div id="asset-en-16">assets/086fba15bf692d71.webp</div><div id="asset-16">assets/6ed3fc9b6420c066.webp</div><div id="asset-17">data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iMTIwMCIgdmlld0JveD0iMCAwIDQwMCA2MDAiPjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNjAwIiBmaWxsPSIjZWY1OTNiIi8+PHBhdGggZD0iTTAgNDh2MTQiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0xMCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMjAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTMwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik00MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNNTAgNDh2MTQiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik02MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNNzAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTgwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik05MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMTAwIDQ4djE0IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMTEwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0xMjAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTEzMCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMTQwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0xNTAgNDh2MTQiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0xNjAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTE3MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMTgwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0xOTAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTIwMCA0OHYxNCIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTIxMCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMjIwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0yMzAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTI0MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMjUwIDQ4djE0IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMjYwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0yNzAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTI4MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMjkwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0zMDAgNDh2MTQiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0zMTAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTMyMCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMzMwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0zNDAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTM1MCA0OHYxNCIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTM2MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMzcwIDQ4djYiIHN0cm9rZT0iIzQ5MTkxMCIvPjxwYXRoIGQ9Ik0zODAgNDh2NiIgc3Ryb2tlPSIjNDkxOTEwIi8+PHBhdGggZD0iTTM5MCA0OHY2IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNNDAwIDQ4djE0IiBzdHJva2U9IiM0OTE5MTAiLz48cGF0aCBkPSJNMCAxOTZoMjI2djM0SDBtMjQ4LTM0aDE1MnYzNEgyNDhNMCAzNzhoOTJ2MzRIMG0xMTAtMzRoMjEwdjM0SDExMG0yMjYtMzRoNjR2MzRIMzM2IiBmaWxsPSIjZmZlM2NlIi8+PHBhdGggZD0iTTAgMjk3LjV2NS4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTQgMjkxLjR2MTcuMyIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik04IDI3OS4xdjQxLjgiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTIgMjcxLjB2NTguMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0xNiAyNzIuNHY1NS4zIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIwIDI4MS4ydjM3LjciIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjQgMjkwLjl2MTguMiIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yOCAyOTYuNXY3LjAiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzIgMjk3LjR2NS4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM2IDI5Ni40djcuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik00MCAyOTYuMnY3LjciIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNDQgMjk2Ljl2Ni4xIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTQ4IDI5Ny41djUuMCIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik01MiAyOTcuM3Y1LjUiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNTYgMjk3LjB2Ni4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTYwIDI5Ny40djUuMyIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik02NCAyOTcuMnY1LjYiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNjggMjk0LjF2MTEuOSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik03MiAyODcuMHYyNi4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTc2IDI3OC45djQyLjIiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNODAgMjc1LjR2NDkuMyIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik04NCAyNzkuOXY0MC4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTg4IDI5MC4wdjIwLjAiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNOTIgMjk3LjJ2NS42IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTk2IDI5My4zdjEzLjMiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTAwIDI3Ny4zdjQ1LjQiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTA0IDI1Ny41djg0LjkiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTA4IDI0Ni42djEwNi43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTExMiAyNTIuMnY5NS41IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTExNiAyNzAuOXY1OC4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTEyMCAyOTAuMXYxOS43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTEyNCAyOTcuNXY1LjAiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTI4IDI4OS4zdjIxLjQiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTMyIDI3My4wdjU0LjEiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTM2IDI2MC44djc4LjUiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTQwIDI2MC44djc4LjMiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTQ0IDI3Mi4ydjU1LjciIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTQ4IDI4Ni42djI2LjkiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTUyIDI5NS44djguNCIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0xNTYgMjk3LjJ2NS42IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE2MCAyOTQuMXYxMS43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE2NCAyOTEuNnYxNi44IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE2OCAyOTIuMXYxNS44IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE3MiAyOTQuNnYxMC44IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE3NiAyOTYuN3Y2LjYiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTgwIDI5Ny41djUuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0xODQgMjk3LjV2NS4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTE4OCAyOTcuNHY1LjEiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMTkyIDI5Ni41djYuOSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0xOTYgMjkzLjV2MTIuOSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMDAgMjg5LjB2MjIuMCIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMDQgMjg1Ljl2MjguMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMDggMjg3LjR2MjUuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMTIgMjkzLjB2MTQuMCIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMTYgMjk3LjR2NS4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIyMCAyOTQuMHYxMi4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIyNCAyODAuOHYzOC4zIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIyOCAyNjMuNnY3Mi43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIzMiAyNTMuMHY5My45IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTIzNiAyNTYuOHY4Ni40IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI0MCAyNzMuMXY1My45IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI0NCAyOTAuOHYxOC4zIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI0OCAyOTcuNHY1LjIiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjUyIDI4Ny44djI0LjQiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjU2IDI2OC42djYyLjgiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjYwIDI1My4wdjkzLjkiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjY0IDI1MS42djk2LjkiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjY4IDI2NC41djcxLjEiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjcyIDI4Mi43djM0LjYiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMjc2IDI5NS4ydjkuNSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yODAgMjk2Ljl2Ni4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI4NCAyOTAuOHYxOC40IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI4OCAyODQuNHYzMS4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI5MiAyODMuMnYzMy42IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTI5NiAyODcuMnYyNS42IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMwMCAyOTIuN3YxNC41IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMwNCAyOTYuNHY3LjMiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzA4IDI5Ny41djUuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zMTIgMjk3LjV2NS4xIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMxNiAyOTcuNXY1LjAiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzIwIDI5Ny4xdjUuNyIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zMjQgMjk1Ljd2OC43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMyOCAyOTMuOHYxMi41IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMzMiAyOTMuNHYxMy4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTMzNiAyOTUuNHY5LjIiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzQwIDI5Ny41djUuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zNDQgMjk1LjF2OS44IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM0OCAyODUuN3YyOC41IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM1MiAyNzIuNXY1NS4wIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM1NiAyNjMuMnY3My42IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM2MCAyNjQuOXY3MC4yIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM2NCAyNzcuNHY0NS4xIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM2OCAyOTIuMXYxNS43IiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM3MiAyOTcuM3Y1LjMiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzc2IDI4Ny4ydjI1LjYiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzgwIDI2Ni45djY2LjIiIHN0cm9rZT0iIzM4MTcxMyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNMzg0IDI0OS40djEwMS4xIiBzdHJva2U9IiMzODE3MTMiIHN0cm9rZS13aWR0aD0iMi41Ii8+PHBhdGggZD0iTTM4OCAyNDYuNHYxMDcuMSIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zOTIgMjU5Ljd2ODAuNiIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0zOTYgMjgwLjJ2MzkuNiIgc3Ryb2tlPSIjMzgxNzEzIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yNDQgMTA3VjUxMCIgc3Ryb2tlPSIjMjQxNzE0IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik0yMzMgMTA0aDIybC0xMSAxOFoiIGZpbGw9IiMyNDE3MTQiLz48dGV4dCB4PSI0NyIgeT0iNTI4IiBmb250LXNpemU9IjcyIiBmaWxsPSIjZmZmM2RkIiBsZXR0ZXItc3BhY2luZz0iLTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtZmFtaWx5PSItYXBwbGUtc3lzdGVtLEJsaW5rTWFjU3lzdGVtRm9udCxIZWx2ZXRpY2EgTmV1ZSxBcmlhbCxzYW5zLXNlcmlmIj5DQzwvdGV4dD48L3N2Zz4=</div><div id="asset-18">assets/dfaf0139833de5ac.avif</div><div id="asset-19">assets/811180a4e31d1693.avif</div><div id="asset-20">assets/61a21155f479bff5.webp</div></div>
+<dialog id="fo-game" aria-labelledby="fo-game-title" aria-describedby="fo-game-note"><div id="fo-stage">
+    <div class="fo-gamebar">
+    <button type="button" id="fo-game-close" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="fo-ic" aria-hidden="true"><path d="M21 12H3m7 7-7-7 7-7"/></svg>退出试玩</button>
+    <b id="fo-game-title"></b>
+    <button type="button" data-language aria-label="切换到英文" title="切换到英文">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.3" ry="9.4"/><path d="M3 12h18"/></svg><b lang="en">EN</b></button><button type="button" id="fo-game-size" aria-label="切换全屏">全屏</button></div>
+    <div id="fo-dock"><div class="fo-wait" role="status"><span></span><p>正在载入游戏</p><button type="button" id="fo-retry" hidden>重新载入</button></div></div>
+    <p id="fo-game-note"></p></div></dialog><div hidden translate="no" id="fo-data-binary" data-hint="按 0 或 1 完成第一张工单" data-hash="2a991aeee8b60b2bfef58a4b3641ef28c36c0dacdfa22fdb120bd3f05e7a9924" data-size="77531" data-url="assets/38603b2a5cc6e859.bin"></div><div hidden translate="no" id="fo-data-count" data-hint="按住点钞键，注意机温" data-hash="c001b3255050e417fcf9c5a8e7a079542f5e35f3d9ef85779efe2b1f82713fee" data-size="152534" data-url="assets/68a341423eb508f4.bin"></div><div hidden translate="no" id="fo-data-tide" data-hint="选择单机战役，按住并拖动引流" data-hash="2515549f0aa7d4f15640ec5a58ec70c8e743ac6d62e530f233f69dd4f714930f" data-size="1689153" data-url="assets/faa0530a47abe5fa.bin"></div><div hidden translate="no" id="media-wide"  data-cover="assets/8a5ac8c6809cdbc5.avif" data-url="assets/d79fd53f211db5d8.mp4"></div><div hidden translate="no" id="media-compare-en" data-cover="assets/402a3d820b2b97bf.jpg" data-url="assets/5d2492fa9fdb41d3.mp4"></div><div hidden translate="no" id="media-compare"  data-cover="assets/9df87966af2718b4.avif" data-url="assets/22f244654a808254.mp4"></div><div hidden translate="no" id="fo-data-portrait" data-hint="竖屏试玩 · 点击农场收获韭葱" data-hash="aefc0c77a2318225c0bb613804468cd8c59955b904b794bd34ea7bfd5fe87cdd" data-size="3222199" data-url="assets/5b2346bd8668d8b0.bin"></div><dialog id="ue-theatre" aria-labelledby="ue-label">
+    <div class="ue-shell">
+      <div class="ue-screen">
+        <video playsinline preload="none" aria-describedby="ue-text"></video>
+        <button class="ue-start" type="button"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="35" fill="#1116" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="M29 22v28l22-14z"/></svg>播放全片</button>
+        <div class="ue-alert" hidden>浏览器未能播放视频。请检查网络连接，或在 Chrome、Safari 中重试。</div>
+      </div>
+      <div class="ue-info">
+        <div class="ue-heading"><div><div class="ue-type">UE5 竖屏游戏广告　/　全片</div><h2 id="ue-label">UE Ad Studio</h2></div><button type="button" data-language aria-label="切换到英文" title="切换到英文">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.3" ry="9.4"/><path d="M3 12h18"/></svg><b lang="en">EN</b></button><button type="button" class="ue-close" aria-label="关闭"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+        <div class="ue-buttons" role="group" aria-label="选择广告视频"><button type="button" data-cut="ue-file-13" data-url="assets/5e2b27a0663a5c10.mp4" data-desc="从太空中采集晶体，升级飞船并对接失散的舱段。舱门打开后，镜头跟随角色进入战斗。"><img loading="lazy" src="assets/08670a8fd711b233.jpg" alt=""><span>飞船对接<small>全片 · 01:09</small></span></button><button type="button" data-cut="ue-file-15" data-url="assets/fa2d152add9cfe24.mp4" data-desc="进入被占领的舱室，击退敌人、救助同伴。随着舱室逐步连通，战斗范围也在扩大。"><img loading="lazy" src="assets/d140d316ddf785e6.jpg" alt=""><span>舱室战斗<small>全片 · 01:07</small></span></button></div>
+        <p id="ue-text" class="ue-caption" aria-live="polite"></p>
+        <div class="ue-record">
+          <h3>《FND_修飞船》制作记录</h3>
+          <p>从零开始制作，第六版于 12 月 24 日 18:01 通过验收。统计涵盖 6 个制作主会话和 57 个子代理会话。</p>
+          <dl>
+            <div><dt>工时 · 并行去重</dt><dd>8:54:21</dd></div>
+            <div><dt>首次启动至交付</dt><dd>18:51:34</dd></div>
+            <div><dt>套餐折算成本</dt><dd>约 54 元</dd></div>
+          </dl>
+          <p class="ue-note">所有代理累计工作 16 小时 58 分 43 秒。折算金额仅计本项目的 AI 套餐用量。</p>
+          <button class="ue-source" type="button">查看原始记录 <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </div>
+    </dialog>
+    <dialog id="ue-log" aria-labelledby="ue-log-title">
+      <div class="ue-log-top"><h3 id="ue-log-title">制作记录原图</h3><button type="button" data-language aria-label="切换到英文" title="切换到英文">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.3" ry="9.4"/><path d="M3 12h18"/></svg><b lang="en">EN</b></button><button type="button" class="ue-close" aria-label="关闭"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+      <img loading="lazy" alt="截至第六版验收，共 6 个制作主会话和 57 个子代理会话，实际工时 8 小时 54 分 21 秒，代理累计 16 小时 58 分 43 秒，启动至交付 18 小时 51 分 34 秒。含缓存共 5.78 亿 Token，非缓存输入及输出共 1,022.81 万 Token，输入缓存命中率 98.47%，项目周额度消耗估算约 7%，套餐折算约 54 元人民币。" src="assets/c4704a7f4eef94b4.jpg"><div class="ledger-en" lang="en">
+<h4>FND_Ship Repair · Project totals</h4>
+<p>From the start of production through approval of the sixth cut on <strong>Dec 24 at 18:01</strong>. Includes all 6 main sessions and 57 subagent sessions.</p>
+<table>
+<thead><tr><th scope="col">Measure</th><th scope="col">Total</th></tr></thead>
+<tbody>
+<tr><th scope="row">Active work, overlaps counted once</th><td><strong>8h 54m 21s</strong></td></tr>
+<tr><th scope="row">Combined time across all agents</th><td>16h 58m 43s</td></tr>
+<tr><th scope="row">Time from start to delivery</th><td>18h 51m 34s</td></tr>
+<tr><th scope="row">Tokens, including cache hits</th><td>578 million</td></tr>
+<tr><th scope="row">Uncached input and output tokens</th><td>10,228,100</td></tr>
+<tr><th scope="row">Input cache hit rate</th><td>98.47%</td></tr>
+<tr><th scope="row">Est. share of weekly allowance</th><td>≈ 7%</td></tr>
+<tr><th scope="row">Est. cost under the plan</th><td><strong>≈ CNY 54</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+    </dialog>
+<script>const locale=(()=>{
+  const dictionary={"郑一剑（Andy）的工作经历与个人作品。UE5 游戏视频制作、试玩广告开发、AI 生产工具研发。代表项目包括自研的 UE Ad Studio、Pstack 的 Codex 适配版、MicBar、Parallel 和 Pulseable。":"Yijian Zheng (Andy) | Experience and portfolio. I make UE5 game videos, develop playable ads and build AI production tools. My projects include UE Ad Studio, my Codex adaptation of Pstack, MicBar, Parallel and Pulseable.","郑一剑｜交互简历与作品集":"Yijian Zheng | Interactive Resume & Portfolio","返回时间线":"Back to the timeline","至今":"Present","时间线":"Timeline","个人导航":"Main navigation","作品":"Work","视频":"Videos","关于我":"About","郑一剑的经历时间线":"Yijian Zheng's career timeline","旋转数字环，拖动或使用方向键，Home 键复位":"Rotate the number ring by dragging or using the arrow keys. Press Home to reset.","郑一剑":"Yijian Zheng","UE5 游戏视频制作":"UE5 Game Videos","试玩广告开发":"Playable Ads","AI 生产工具研发":"AI Production Tools","工作经历":"Experience","查看 UE Ad Studio 和 Pstack":"Explore UE Ad Studio and Pstack","大学期间　/　专业学习":"College / Studies","河北美术学院":"Hebei Academy of Fine Arts","艺术与科技 · VR 方向":"Art and Technology · Virtual Reality","大学期间　/　创办工作室":"College / Studio co-founder","因果工作室":"Yinguo Studio","技术美术 · 视频设计师 · 美术总监":"Technical Artist · Video Designer · Art Director","肆野视创":"Siye Shichuang","UE4 技术美术 · 视频设计师":"UE4 Technical Artist · Video Designer","英雄游戏":"Hero Games","UE5 视频设计师":"UE5 Video Designer","2024.07 — 至今":"2024.07 — Present","趣影互动":"Quying Interactive","试玩广告 · UE5 与 AI 视频 · 蓝图工具":"Playable ads · UE5 & AI video · Blueprint tools","时间线，可用左右方向键选择、回车查看":"Timeline. Use the left and right arrow keys to select an entry and press Enter to open it.","大学期间":"College","2018.09 河北美术学院，打开经历":"September 2018, Hebei Academy of Fine Arts. View my studies.","入学":"Enrolled","2019.11 大学期间，因果工作室，打开经历":"November 2019, Yinguo Studio during college. View my work.","因果":"Yinguo","2021.07 肆野视创，打开经历":"July 2021, Siye Shichuang. View my work.","肆野":"Siye","2021.11 英雄游戏，打开经历":"November 2021, Hero Games. View my work.","英雄":"Hero","2024.07 趣影互动，打开经历":"July 2024, Quying Interactive. View my work.","趣影":"Quying","了解工作经历":"View roles","点击时间节点，查看经历":"Click a point to explore my timeline","沿线滑动预览，轻点节点展开":"Swipe to preview. Tap a point to open.","了解大学经历":"My college years","了解在因果工作室的工作经历":"My work at Yinguo Studio","了解在肆野视创的工作经历":"My work at Siye Shichuang","了解在英雄游戏的工作经历":"My work at Hero Games","首页视觉模式":"Home page visual effects","星爆":"Starburst","星爆 · 1":"Starburst · 1","矩阵":"Matrix","矩阵 · 2":"Matrix · 2","工作经历与教育背景":"Experience and education","选择经历":"Choose a timeline entry","校内经历":"College experience","专业学习":"Studies","查看原图，河北美术学院南校区灰姑娘城堡群，河北美术学院官网实拍":"View the original photo of the Cinderella Castle complex on the South Campus of Hebei Academy of Fine Arts, from the academy's website","河北美术学院南校区灰姑娘城堡群，河北美术学院官网实拍":"Cinderella Castle complex on the South Campus of Hebei Academy of Fine Arts. Photo from the academy's website.","南校区 · 灰姑娘城堡群实拍":"South Campus · Cinderella Castle complex","查看图片来源，河北美术学院南校区官方相册，需联网":"Open the original photo in the official South Campus gallery of Hebei Academy of Fine Arts. Internet access required.","图源　河北美术学院官网 ↗":"Source · Hebei Academy of Fine Arts ↗","2018 年 9 月，我进入河北美术学院设计艺术学院，学习艺术与科技专业的虚拟现实方向。":"I enrolled in the School of Art and Design at Hebei Academy of Fine Arts in September 2018. I studied Art and Technology with a focus on virtual reality.","我从手绘学起，用 3ds Max 建模、Photoshop 处理图像、Premiere Pro 剪辑。接触 UE4 和 Unity 后，我开始把模型放进场景，让画面响应人的操作。":"I learned to draw by hand, model in 3ds Max, edit images in Photoshop and cut video in Premiere Pro. In UE4 and Unity, I began placing my models in scenes that responded to user input.","大二那年，我和学长一起创办":"In my second year, I co-founded ","，开始接触工程动画和 VR 项目。":" with an upperclassman and began working on engineering animation and VR projects.","2022 年 6 月本科毕业　·　英语 CET-4":"Bachelor's degree · June 2022 · English CET-4","放大查看盾构机施工剖面，AI 生成概念示意":"Enlarge the AI-generated concept art showing a tunnel boring machine at work in cross section","盾构机施工剖面，AI 生成概念示意":"Cross section of a tunnel boring machine at work. AI-generated concept art.","盾构机演示":"Tunnel boring demo","放大查看石家庄设计院 BIM 施工动画，AI 生成概念示意":"Enlarge the AI-generated concept art for the BIM construction animation for Shijiazhuang Design Institute","石家庄设计院 BIM 施工动画，AI 生成概念示意":"BIM construction animation for Shijiazhuang Design Institute. AI-generated concept art.","BIM 施工动画":"BIM construction animation","放大查看金科地产智慧小区，AI 生成概念示意":"Enlarge the AI-generated concept art for Jinke Properties' smart residential community","金科地产智慧小区，AI 生成概念示意":"Smart residential community for Jinke Properties. AI-generated concept art.","智慧小区":"Smart community","放大查看邢台园博园 VR 飞行射击游戏，AI 生成概念示意":"Enlarge the AI-generated concept art for the VR flight shooter at Xingtai Garden Expo Park","邢台园博园 VR 飞行射击游戏，AI 生成概念示意":"VR flight shooter at Xingtai Garden Expo Park. AI-generated concept art.","园博园 VR 飞行":"Garden Expo VR flight","AI 生成概念示意":"AI-generated concept art","点选放大":"Select to enlarge","大二时，我和学长一起创办了因果工作室。我从学徒做起，先在 UE4 里搭建场景、制作材质，后来用蓝图实现交互，也开始承接项目，逐渐成为工作室的美术总监。":"In my second year of college, I co-founded Yinguo Studio with an upperclassman. I started as an apprentice, building scenes and materials in UE4. Later I used Blueprints to add interactions, took on client projects and became the studio's art director.","我们为石家庄设计院制作 BIM 施工动画，也参与了金科地产智慧小区和盾构机演示项目。工程动画的难点，是把地下或机器内部的施工过程讲清楚。":"We animated construction sequences using BIM models for Shijiazhuang Design Institute. We also worked on a smart community for Jinke Properties and a tunnel boring machine demo. The hard part was showing what happens underground or inside a machine.","做邢台园博园的 VR 飞行射击游戏时，视角交到了玩家手里。我开始把场景制作和蓝图交互用在同一个项目中。":"Our VR flight shooter for Xingtai Garden Expo Park put players in control of the camera. It was the first time I combined environment art and Blueprint interactions in one project.","放大查看北京富力广场《戏精桃花源》漫游预演，AI 生成概念示意":"Enlarge the AI-generated concept art for the Peach Blossom Theater walkthrough at Beijing R&F Plaza","北京富力广场《戏精桃花源》漫游预演，AI 生成概念示意":"Peach Blossom Theater walkthrough at Beijing R&F Plaza. AI-generated concept art.","北京富力广场《戏精桃花源》":"Peach Blossom Theater · Beijing R&F Plaza","放大查看福建船厂演出预演，AI 生成概念示意":"Enlarge the AI-generated concept art for the Fujian shipyard show preview","福建船厂演出预演，AI 生成概念示意":"Preview of a show at a Fujian shipyard. AI-generated concept art.","福建船厂演出预演":"Fujian shipyard show preview","在肆野视创科技有限公司，我用 UE4 为两个项目做预演。一项交付能自由漫游的工程，另一项交付模拟观众视角的视频。":"At Siye Shichuang Technology, I used UE4 to preview two projects. I delivered an interactive walkthrough for one and a video from the audience's point of view for the other.","北京富力广场的《戏精桃花源》落地前，我用模型、材质和灯光还原园区。团队可以在漫游中发现问题，调整后再向商场汇报进度，和施工方核对效果。":"Before Peach Blossom Theater opened at Beijing R&F Plaza, I modeled the park and set up materials and lighting. The team used the walkthrough to spot and fix issues, report progress to mall management and review the design with the builders.","福建船厂演出时，观众席会向厂房深处移动。我用 UE 定序器安排机械结构拼装、拆解的时机，从移动观众席的视角预演整个过程。":"During a show at a Fujian shipyard, the seats moved deeper into the workshop. I used Unreal Engine's Sequencer to time how the machinery came together and came apart. I previewed the whole sequence from the moving seats.","查看《星际 52 区》项目资料，":"View details for Area 52","星际 52 区":"Area 52","查看《战双帕弥什》项目资料，":"View details for Punishing: Gray Raven","战双帕弥什":"Punishing: Gray Raven","查看《猎龙联盟》项目资料，港台版图标":"View details for Inariel Legend. Icon from the Hong Kong and Taiwan release.","猎龙联盟":"Inariel Legend","港台版图标":"HK/Taiwan icon","查看《遇见龙》项目资料，":"View details for Summon Dragons","遇见龙":"Summon Dragons","查看《遇见龙 2》项目资料，":"View details for Summon Dragons 2","遇见龙 2":"Summon Dragons 2","查看《圣罗兰骑士团》项目资料，日版图标":"View details for Knights of Saint Laurent. Icon from the Japanese release.","圣罗兰骑士团":"Knights of Saint Laurent","日版图标":"Japanese icon","参与推广的游戏":"Games I helped promote","点选图标查看资料":"Select an icon for details","条买量视频":" user acquisition videos","条用 UE 制作":" made in UE","款游戏":" games","2021 年 11 月，我以实习生身份加入北京卓越晨星科技有限公司，负责制作游戏买量视频。2022 年 7 月转正。":"I joined Beijing Zhuoyue Chenxing Technology as an intern in November 2021 to make user acquisition videos for games. I went full-time in July 2022.","我和市场团队核对创意，协调美术同事补齐场景、动作和特效。我用":"I reviewed concepts with marketing and worked with artists to supply missing environments, animations and effects. I","UE 蓝图还原玩法":"recreated gameplay with UE Blueprints","，调整材质和灯光，渲染后在 Premiere Pro 和 After Effects 里剪辑、包装。":", adjusted materials and lighting, then rendered the shots. I edited the footage and added motion graphics in Premiere Pro and After Effects.","部分后期包装视频和 UE 视频在投放中取得了":"Some of my motion graphics and Unreal Engine ads achieved ","较高的点击率和转化率":"high click-through and conversion rates","我参与推广的《赤潮：永恒进化》，在国内以《星际 52 区》发行。":"I helped promote Red Tides: Eternal Evolution, released in China as Area 52.","北京趣影互动科技有限公司":"Beijing Quying Interactive Technology","上一段岗位":"Previous role","下一段岗位":"Next role","在趣影互动的六段工作经历":"My six roles at Quying Interactive","条":"videos","累计制作的游戏广告视频":"Total game ads produced","从脚本到 UE5 广告成片":"From script to finished UE5 ad","我和趣加（FunPlus）的创意团队逐镜头确认角色、场景和动作需求，协调美术团队补齐素材。我在":"I went through each shot with the FunPlus creative team to confirm characters, settings and actions, then worked with artists to fill any gaps. I created and rendered the shots in","中制作并渲染画面，再完成剪辑与包装。":"before editing the footage and adding motion graphics.","蓝图开发工程师":"Blueprint Developer","约":"≈","至":" to ","团队相关操作平均提速":"Average speed gain on these tasks for the team","用蓝图工具减少手动设置关键帧的步骤":"Fewer manual steps for keyframing with Blueprints","作为团队核心成员，我协助同事编写 UE 蓝图，把视频制作中反复用到的操作做成":"As a core team member, I helped colleagues write UE Blueprints. Together we automated repetitive steps in video production with ","多款可复用的工具":"a set of reusable tools","AI 蓝图开发工程师":"AI Blueprint Developer","AI 辅助":"AI-assisted","UE 蓝图与视频工具开发":"UE Blueprints and video tools","把 AI 引入蓝图开发":"Introducing AI to Blueprint development","我主动向公司申请引入 AI，用它辅助编写":"I asked the company to adopt AI and used it to help write","UE 蓝图":"UE Blueprints","，为团队开发视频制作工具。":" for the team's video production tools.","AI 视频设计师":"AI Video Designer","兼任":"Second role","每两周完成 · 2026 年 2 至 4 月":"Every two weeks · Feb to Apr 2026","用 AI 视频模型将创意脚本转化为成片":"Turning scripts into finished ads with AI video models","2026 年 2 月，我开始兼任 AI 视频设计师，根据创意团队的脚本生成画面并完成制作。":"In February 2026, I took on a second role as an AI video designer. I generated footage from the creative team's scripts and finished each video. ","5 月转向游戏设计后":"After switching to game design in May","，我继续兼任到 6 月。":", I kept the video role through June.","AI 游戏设计师":"AI Game Designer","至少":"At least","款":"playable ad","个人每月交付的试玩游戏":"My monthly output","开发试玩广告，带教两名实习生":"Making playable ads and mentoring two interns","我用 AI 平台为趣加（FunPlus）开发试玩广告（Playable Ads），向平台研发团队反馈问题并提出多项改进建议。":"I use an AI platform to develop playable ads for FunPlus. I report issues to the developers and have suggested several improvements.","2026 年 9 月底起，我带教":"In late September 2026, I began mentoring","2 名实习生":"2 interns","。两人入职就参与制作，首月在少量指导下":". Both joined production immediately. With little guidance, they ","各交付 1 款":"each delivered 1","试玩游戏，之后能独立制作。":" playable ad in their first month and went on to work independently.","UE5 AI 视频设计师":"UE5 & AI Video Designer","同期":"Concurrent","独立制作":"Solo production","UE5 游戏视频":"UE5 game videos","UE Ad Studio · 从分镜到审片":"UE Ad Studio · From storyboards to review","我组建了自己的":"I put together my own","AI Agent 团队":"team of AI agents","，辅助建模、动画、场景搭建和交互。重新剪辑后，旧版时间码很难直接用于审片。我开发了":" to help me model, animate, build scenes and add interactions. After each new cut, the old timecodes were hard to use for review. I built","，把录屏里的修改意见定位到 UE 定序器的具体帧。我也独立负责渲染、剪辑和配音。":" to match feedback in screen recordings to exact frames in Unreal Engine's Sequencer. I also handled rendering, editing and voice-over myself.","趣影互动期间的平台开发":"Platforms I built at Quying Interactive","3D 试玩广告制作平台":"3D playable ad platform","后来，我自行开发了这套平台，支持 AI 辅助开发、可视化编辑和即时试玩。作品可导出为独立 HTML 文件。改用它的项目":"I later built Pulseable on my own. It supports AI-assisted development, visual editing, instant playtesting and standalone HTML export. Projects that switched to Pulseable ","无需再支付趣加平台使用费":"no longer incurred FunPlus platform fees","公司内部平台":"In-house platform","AI 视频创作与试玩交付":"AI video production and playable ad delivery","我为公司开发了内部平台，集成 AI 视频创作、模型查看器和试玩广告质检、打包工具。单款试玩广告的质检和打包时间从":"I built a platform where our team can create AI videos, inspect models, and test and package playable ads. It cut testing and packaging time per ad from","2 至 3 天缩短到 1 天":"2–3 days to 1 day","，同时省去外部平台质检费。":" and eliminated external testing fees.","同期个人作品":"Personal projects during this time","全部作品":"All work","郑一剑的交互简历":"Yijian Zheng’s interactive résumé","首页":"Home","个人时间线":"Career timeline","游戏、影像与工具":"Games, films and tools","趣影互动所选岗位":"selected role at Quying Interactive","请在支持 MP4 的浏览器中点按播放。":"Press play in a browser that supports MP4.","还原":"Exit full screen","请使用新版 Chrome、Safari 或 Edge 打开试玩版。":"Use a recent version of Chrome, Safari or Edge to play.","游戏资源暂时无法读取，请稍后重试。":"Game files are unavailable. Please try again later.","游戏数据不完整，请刷新页面重试。":"The game download is incomplete. Refresh to try again.","载入时间较长，请检查浏览器是否支持 WebGL 和本地存储。":"Loading is taking longer than expected. Check that WebGL and local storage are available.","无法载入游戏，请使用新版浏览器。":"The game couldn’t load. Try an up-to-date browser."," · 在线试玩":" · Online demo","液体战争":"Liquid War","韭葱工厂":"Leek Factory Tycoon","竖屏适配":"Portrait mode","点钞机别停":"Keep Counting","我？AI？":"Me? AI?","GTA 6 预告片":"GTA 6 trailer","作品选集":"Selected work","个人作品选集":"Personal projects","个人主页":"My profiles","B 站空间":"Bilibili","UE5 广告实录":"UE5 game ads","研发工具":"Production tools","B 站视频":"Bilibili videos","六个项目":"Six projects","查看我？AI？，叙事增量游戏":"View the narrative incremental game Me? AI?","叙事增量游戏":"Narrative incremental game","试玩我？AI？":"Play Me? AI?","试玩":"Play","查看点钞机别停，模拟经营游戏":"View Keep Counting, a management simulation","模拟经营游戏":"Management sim","试玩点钞机别停":"Play Keep Counting","查看液体战争，即时策略游戏":"View Liquid War, a real-time strategy game","即时策略游戏":"Real-time strategy","试玩液体战争":"Play Liquid War","查看韭葱工厂，移动端竖屏适配":"View Leek Factory Tycoon, adapted for portrait mode on mobile","移动端竖屏适配":"Mobile portrait mode","试玩韭葱工厂":"Play Leek Factory Tycoon","查看 YT2Bili，AI 视频自动化处理与本地模型部署":"View YT2Bili, AI video automation and local model deployment","视频自动化与模型部署":"Video automation & model deployment","查看GTA 6 预告片，Three.js 镜头重建":"View the GTA 6 trailer, rebuilt shot by shot in Three.js","Three.js 镜头重建":"Three.js remake","在 YouTube 观看 GTA 6 预告片重建版":"Watch the GTA 6 trailer remake on YouTube","自研 Codex 插件 · UE5 游戏广告制作与审片":"Custom Codex plugin for producing and reviewing UE5 game ads","我把分镜设计、UE5 制作和审片整合进同一个插件，用它独立完成了":"I built a plugin for storyboarding, UE5 production and video review. I used it to make","2 条竖屏游戏广告":"2 vertical game ads","。《FND_修飞船》第六版已通过验收。":" on my own. The sixth cut of FND_Ship Repair was approved.","重新剪辑后，旧版的时间码就不准了。我用 Python 在各版视频中匹配同一段动作，再根据渲染记录找到 Sequencer 里的对应帧，核对角色动作和 Niagara 特效。":"After a recut, the old timecodes no longer match. I use Python to find the same action in each cut, then use render logs to locate the exact frame in Sequencer and check the character animation and Niagara effects.","看成片与制作记录":"View ads and production notes","审片示意":"Review diagram","逐帧审片示意，对齐录屏与成片，定位到 Sequencer 时间轴上的动作与特效":"Frame-by-frame review. The screen recording and final cut line up with the motion and effects tracks in Sequencer.","录屏":"Capture","成片":"Final cut","动作":"Motion","开源项目适配 · Codex 多智能体协作":"Open-source adaptation for multi-agent work in Codex","我将 Lauren Tan 的开源项目 Pstack 封装成 Codex 插件，按开发、测试和复核等角色配置模型与推理强度。适配版包含":"I packaged Lauren Tan's open-source Pstack project as a Codex plugin. I set the model and reasoning effort for each role, including development, testing and review. My version includes","60 项技能":"60 skills","和":"and","22 套工作流程":"22 workflows","并行开发时，我先划分各代理可修改的文件，避免互相覆盖。关键改动由未参与开发的代理独立复核，再由主代理按实际使用流程验收。":"I assign each agent its own files so they can work in parallel without overwriting each other's changes. An agent that didn't write the code reviews major changes. The lead agent then tests the full user workflow.","查看分工示例":"See how agents split the work","示例　 /　为播放器增加视频切换功能":"Example / Switching videos in a player","并行处理":"In parallel","开发代理修改播放器，测试代理单独编写切换视频的回归测试。":"One agent updates the player while another writes a regression test for switching videos.","独立复核":"Peer review","第三个代理检查切换逻辑，确认前一段视频已停止播放。":"A third agent checks the logic and verifies that the previous video stops playing.","最终验收":"Final test","主代理在浏览器中打开作品，依次播放、切换、关闭并重新打开视频。":"The lead agent opens the project in a browser, plays a video, switches to another, closes it and reopens it.","麦克风输入监测":"Microphone level meter","桌面置顶条显示麦克风输入。安静 3 秒后可自动变淡，有声音时恢复显示。支持 Windows、macOS、Linux 和 Web，不保存音频。":"An always-on-top bar shows your mic level. It can fade after 3 seconds of silence and reappear when sound returns. MicBar runs on Windows, macOS, Linux and the web. It never stores audio.","在线体验":"Try online","B 站演示":"Bilibili demo","Codex 本地任务看板":"Local task board for Codex","把多台电脑上的 Codex 会话关联到本地任务卡。可以筛选会话、去除重复项，拖动卡片调整任务状态，查看最新进展。远端会话只读。":"Parallel links Codex sessions across computers to local task cards. You can filter sessions, remove duplicates, drag cards to update their status and preview progress. Remote sessions are read-only.","我把 AI 辅助开发、可视化编辑和即时试玩放进同一套工具。创作者可以边编辑边试玩，完成后导出独立的 HTML 文件。":"I combined AI-assisted development, visual editing and live playtesting in one tool. Creators can play an ad as they edit it, then export it as a standalone HTML file.","项目视频":"Project videos","B 站项目视频":"Project videos on Bilibili","九个项目的公开演示，点击视频在 B 站观看":"Public demos of nine projects. Select a video to watch it on Bilibili.","我做了个游戏，用 0 和 1 教机器替我打工｜《我？AI？》":"I made a game where you teach a machine to do your job with 0 and 1 | Me? AI?","我？AI？，在 B 站观看，我做了个游戏，用 0 和 1 教机器替我打工｜《我？AI？》，01:01":"Watch Me? AI? on Bilibili. I made a game where you teach a machine to do your job with 0 and 1. 01:01","我做了个点钞小游戏，点到第 498 张就卡钞了｜《点钞机别停》":"I made a cash-counting game. It jammed on note 498 | Keep Counting","点钞机别停，在 B 站观看，我做了个点钞小游戏，点到第 498 张就卡钞了｜《点钞机别停》，01:01":"Watch Keep Counting on Bilibili. I made a cash-counting game. It jammed on note 498. 01:01","我做了一款用墨滴打仗的游戏｜《液体战争》1 分钟实机演示":"I made a game where ink drops fight | Liquid War · 1 minute of gameplay","液体战争，在 B 站观看，我做了一款用墨滴打仗的游戏｜《液体战争》1 分钟实机演示，01:01":"Watch Liquid War on Bilibili. I made a game where ink drops fight. 1 minute of gameplay. 01:01","我给一家小饭馆配了32座工厂｜《韭葱工厂》扩张篇":"I built 32 factories for one tiny restaurant | Leek Factory Tycoon · Expansion","韭葱工厂 · 扩张篇，在 B 站观看，我给一家小饭馆配了32座工厂｜《韭葱工厂》扩张篇，01:04":"Watch Leek Factory Tycoon · Expansion on Bilibili. I built 32 factories for one tiny restaurant. 01:04","韭葱工厂 · 扩张篇":"Leek Factory Tycoon · Expansion","Mac 菜单栏太挤了，我用新编程语言 Rattle 做了个小托盘":"My Mac menu bar was full, so I built a tiny tray in a new language called Rattle","RattleFold，在 B 站观看，Mac 菜单栏太挤了，我用新编程语言 Rattle 做了个小托盘，01:01":"Watch RattleFold on Bilibili. My Mac menu bar was full, so I built a tiny tray in a new language called Rattle. 01:01","Mac 菜单栏工具":"Mac menu bar tool","Codex 会话太多，先看哪个？我给自己做了个本地任务看板｜Parallel":"Too many Codex sessions. Which one first? I built a local task board | Parallel","Parallel，在 B 站观看，Codex 会话太多，先看哪个？我给自己做了个本地任务看板｜Parallel，01:01":"Watch Parallel on Bilibili. Too many Codex sessions. Which one first? I built a local task board. 01:01","Codex 任务看板":"Codex task board","FunDesk：桌面小鸭与弹球互动｜桌面宠物项目介绍":"Meet FunDesk, a desktop pet duck that plays with a bouncing ball","FunDesk，在 B 站观看，FunDesk：桌面小鸭与弹球互动｜桌面宠物项目介绍，01:07":"Watch FunDesk on Bilibili. Meet my desktop pet duck and watch it play with a bouncing ball. 01:07","桌面宠物":"Desktop pet","我做了一个 Codex 视频工作流！从脚本到 3D 短片，1 分钟看懂 A2V":"I built a Codex workflow that turns scripts into 3D shorts | A2V in 1 minute","A2V，在 B 站观看，我做了一个 Codex 视频工作流！从脚本到 3D 短片，1 分钟看懂 A2V，01:01":"Watch A2V on Bilibili. I built a Codex workflow that turns scripts into 3D shorts. A2V in 1 minute. 01:01","视频制作工作流":"Video workflow","我给 GitHub 上的 B 站投稿工具加了个字幕开关，还开源了本地版！":"I added a subtitle switch to a Bilibili uploader on GitHub and open-sourced my local version","YT2Bili，在 B 站观看，我给 GitHub 上的 B 站投稿工具加了个字幕开关，还开源了本地版！，01:04":"Watch YT2Bili on Bilibili. I added a subtitle switch to a Bilibili uploader on GitHub and open-sourced my local version. 01:04","点击封面或标题，在 B 站观看":"Select a cover or title to watch on Bilibili","郑一剑　 /　 作品选集":"Yijian Zheng / Selected work","叙事增量游戏　　 01　/　06":"Narrative incremental game　 01 / 06","实机画面":"Gameplay","切换我？AI？的封面和图解":"Switch between the cover and diagram for Me? AI?","第一单，识别差异":"First order · Compare digits","输入":"Input","判断":"Decision","按键":"Key","相同":"Same","不同":"Different","产线接手":"Pipeline runs","我？AI？ · 实机画面":"Me? AI? · Gameplay","查看图解":"View diagram","竖屏网页 · 离线单文件":"Portrait web game · One offline file","开局，按 0 或 1 判断两位数字是否相同。最后，还是这两个键，你要决定是否留下自己的记录。":"Press 0 or 1 to tell the machine whether two digits match. By the end, you use those same keys to decide whether to keep your own record.","直接试玩":"Play now","数字键 / 触屏":"Number keys / Touch","在 B 站看实机演示　01:01":"Bilibili gameplay demo　01:01","项目细节":"Project details","第一张工单":"Your first work order","你扮演一个刚启动的 AI。第一条规则是相同按 0，不同按 1。答对 8 次，机器就会接手这道工序，你可以开始学下一条规则。":"You play an AI that has just booted up. Press 0 if the digits match and 1 if they differ. After 8 correct answers, the machine takes over that step and you can learn the next rule.","看得见的算力":"Visible computing power","灯阵里每一盏装好的灯都对应一条独立计时的产线。灯闪一次，算力就到账一次。用算力加速、复制或替换产线，会直接改变灯阵的节奏。":"Each light you install in the array represents a lane with its own timer. Every flash earns computing power. Spend it to speed up, copy or replace a lane and the rhythm of the lights changes.","把选择还给玩家":"The final choice","32 张工单":"32 work orders","完成最后一张工单，产线照常运转。你可以继续经营，也可以打开清理指令。启动时一闪而过的编号再次出现，删除和保留通往两个结局。":"The pipeline keeps running after the last work order. Keep managing it or open the cleanup instruction. The ID you glimpsed at startup appears again. Delete it or keep it to reach one of two endings.","进度保存　切到后台时，游戏会保存工单进度、灯阵布局和每道工序的速度。":"Autosave　When the game goes into the background, it saves your work order progress, light array layout and the speed of each step.","模拟经营游戏　　 02　/　06":"Management simulation　 02 / 06","切换点钞机别停的封面和图解":"Switch between the cover and diagram for Keep Counting","速度与温度":"Speed and heat","按住点钞":"Hold to count","冷机 28°C":"Cold start 28°C","降速":"Slows down","恢复":"Full speed","机温变化示意":"Machine temperature","正常通过 10 张":"10 notes counted","损坏 1 张":"1 note damaged","点钞机别停 · 实机画面":"Keep Counting · Gameplay","Keep Counting　/　v0.8 试玩版":"Playable demo / v0.8","点钞越快，进纸声越密。机温升到 80°C，机身开始抖动，点钞速度自动降低。":"As the count speeds up, you hear the notes feed through faster. At 80°C the machine starts shaking and automatically slows down.","按住 / 下拉":"Hold / Pull down","听出机器的速度":"Speed you can hear","首班 10,000 张":"First shift · 10,000 notes","按住点钞键，进纸、离轮和落捆各有声音。换上更快的搓钞轮，纸张摩擦的节奏随之变密，玩家不用一直盯着计数器。":"Hold the count button and you can hear each note feed in and leave the roller, then the finished bundle drop. With a faster feed roller, the paper rustles more often. You can hear your pace without watching the counter.","让机身报温":"Signs of overheating","温度达到 80°C，机器自动降速，一侧机脚翘起，机身开始颠动。回落到 64°C 才恢复原速。想持续提速，就要给散热留出预算。":"At 80°C the machine slows down on its own. One foot lifts and the machine starts to bounce. It only returns to full speed at 64°C. To sustain higher speeds, budget for cooling.","亲手处理损失":"Clearing jams by hand","初始卡钞率 40%":"Initial jam risk · 40%","每数一张赚一分钱，卡坏一张损失一角。未升级时，每次过热都有 40% 的概率卡住 1 至 10 张纸钞。机身停稳后，玩家逐张向下抽出损钞，清完才能继续。":"You earn ¥0.01 per note and lose ¥0.10 per damaged note. Before upgrades, there's a 40% chance of jamming 1 to 10 notes each time the machine overheats. Once it stops shaking, pull the damaged notes down one at a time. Clear them all to resume.","实现形式　黑白竖屏界面，同一套游戏逻辑可构建离线网页和微信小游戏工程。":"Builds　The game has a black-and-white portrait layout. The same game logic powers both an offline web build and a WeChat Mini Game project.","即时策略游戏　　 03　/　06":"Real-time strategy　 03 / 06","切换液体战争的封面和图解":"Switch between the cover and diagram for Liquid War","双指分流与包夹":"Split and flank with two fingers","占领潮泵":"Capture the tide pump","侧翼绕行":"Flank the enemy","分兵":"Split","对手":"Enemy","一路补充墨量，另一路绕到对手身后":"One stream refills. One slips behind the enemy.","液体战争 · 实机画面":"Liquid War · Gameplay","墨潮实验室　/　v1.1":"Ink Tide Lab / v1.1","手指拖出一条路线，墨潮就顺势涌过去。正面推不动时，可以分出一股，从侧面包夹对手。":"Trace a path with your finger and the ink flows along it. If a head-on push stalls, split off a stream and flank your opponent.","单机战役":"Solo campaign","让潮汐改写路线":"Routes that shift with the tide","20 关战役":"20-level campaign","在“借潮渡口”里，涨潮时可以借势渡河，抢占对岸的潮泵。退潮时水流变了，改走侧面的静水道，就能绕开橙方。":"In Tide Crossing, ride the rising tide across the river to seize the tide pump on the far bank. When the tide ebbs, the current shifts. Take the calm side channel to get around the orange team.","分兵争夺补给":"Splitting up for supplies","2–4 人局域网":"LAN · 2–4 players","联机时，双指可以把墨潮分成两路。一路守住潮泵补充墨量，另一路绕后同化对手。闸门一换向，原先的近路也可能被切断。":"In multiplayer, use two fingers to split your ink. Hold the tide pump with one stream to replenish your supply. Send the other around the back to absorb enemy ink. When a gate changes direction, it can cut off a shortcut.","争夺最后一滴墨":"Down to the last drop","2 分钟":"2 minutes","对局中只剩一队就立即决出胜负。两分钟后仍有多队存活，则按剩余墨量排名。临近终局，保住一股墨潮也可能比追击更有价值。":"The last team standing wins immediately. If several teams survive for two minutes, the game ranks them by how much ink they have left. Near the end, saving one stream can matter more than chasing an opponent.","联机范围　同一局域网内，所有玩家需使用同一种客户端（网页或微信小游戏）。":"Local multiplayer　Everyone needs to be on the same local network and use the same client, either the web game or the WeChat Mini Game.","移动端竖屏适配　　 04　/　06":"Mobile portrait mode　 04 / 06","切换韭葱工厂的封面和图解":"Switch between the cover and diagram for Leek Factory Tycoon","竖屏操作区":"Portrait controls","安全区":"Safe area","工厂视图":"Factory view","常驻底栏":"Fixed bottom bar","抓取速度":"Grab speed","传送带速度":"Belt speed","农场和工厂增益":"Farm & factory +","箱子升级":"Crate upgrades","韭葱工厂 · 实机画面":"Leek Factory Tycoon · Gameplay","我负责网页版的竖屏适配，把四个常用操作入口放在底栏。玩家用拇指就能调整传送带速度，观察产线时也不会被按钮挡住。":"I adapted the web game for portrait mode and put four common controls in a bottom bar. Players can adjust the belt speed with a thumb while keeping the production line in view.","竖屏适配 · 在线试玩":"Portrait mode · Online demo","在 B 站看扩张篇　01:04":"Bilibili expansion demo　01:04","留出操作空间":"Room for touch controls","竖屏布局":"Portrait layout","保留原版引擎和画面比例，按手机可用空间安排工厂视图。给顶部安全区和底部触控区各留出位置，避免按钮挡住生产区。":"I kept the original engine and aspect ratio and sized the factory view to fit the phone. I reserved a safe area at the top and space for touch controls at the bottom so buttons stay clear of the production floor.","把常用操作移到拇指下":"Controls within thumb reach","4 个固定入口":"4 fixed controls","抓取速度、传送带速度、农场和工厂增益、箱子升级都放在底栏。观察产线时，四个入口始终在同一位置。":"The bottom bar holds the grab and belt speed controls, the farm and factory boost, and crate upgrades. All four stay in place as you watch the production line.","让配方一眼读懂":"Recipes at a glance","材料 → 成品":"Inputs → Outputs","机器面板和配方册都把原料图标与数量放在左边，成品和产量放在右边。为简体中文补绘位图字形，保留像素界面的节奏。":"Both the machine panel and recipe book show ingredient icons and quantities on the left, with products and yields on the right. I drew bitmap glyphs for Simplified Chinese to match the pixel interface.","原作　Leek & Ribs Games《Leek Factory Tycoon》。个人工作为网页版竖屏适配。":"Leek Factory Tycoon by Leek & Ribs Games. I adapted the web version for portrait mode.","私有仓库":"Private repository","视频本地化工具　　 05　/　06":"Video localization tool　 05 / 06","封面设计":"Cover art","切换YT2Bili的封面和图解":"Switch between the cover and diagram for YT2Bili","字幕与成片的版本校验":"Subtitle and video version check","首次烧录":"First burn-in","匹配":"Match","字幕 A":"Subtitles A","成片 A":"Video A","修改字幕":"Edit subtitles","暂停提交":"Submission paused","字幕 B":"Subtitles B","重新烧录":"Burn in again","成片 B":"Video B","适用于要求字幕的任务":"For jobs that require subtitles","YT2Bili · 封面设计":"YT2Bili · Cover art","机制图解":"Diagram","查看封面":"View cover","AI 视频自动化处理与本地模型部署":"AI video automation and local model deployment","我选定 Whisper large-v3-turbo，提出本地部署和平台接入需求。在 Codex 协助下，我用 MLX 将语音转写服务部署到 Mac，并接入 YT2Bili，用于实际视频处理。":"I chose Whisper large-v3-turbo and defined the requirements for local deployment and integration. With help from Codex, I used MLX to run the transcription service on my Mac and connected it to YT2Bili to process videos.","在 B 站看项目介绍　01:04":"Bilibili project overview　01:04","本地语音转写":"Local transcription","平台优先使用已有字幕。需要转写时，平台通过兼容 OpenAI 的 API 调用本地 Whisper，结合 Silero VAD 检测人声，按时间戳对齐转写结果并生成字幕。":"YT2Bili uses existing subtitles first. When it needs a transcript, it calls a local Whisper model through an OpenAI-compatible API. Silero VAD detects speech, and YT2Bili uses timestamps to align the transcript and generate subtitles.","中文翻译与压制":"Chinese translation and burn-in","平台调用独立的 DeepSeek 文本模型，将字幕译成中文并润色。工作台标出字幕空档和重叠，便于复核。FFmpeg 负责将中文字幕自动压入视频。":"A separate DeepSeek text model translates the subtitles into Chinese and refines the wording. The workspace flags gaps and overlaps for review. FFmpeg automatically burns the Chinese subtitles into the video.","提交前校验":"Checks before submission","字幕与成片":"Subtitles and video","对需要字幕的任务，工作台会比对字幕版本与烧录记录。如果改过字幕却没有重新压制，系统就会暂停提交，转入人工审核。":"For jobs that require subtitles, YT2Bili checks the subtitle version against the burn-in log. If the subtitles have changed since the last render, it pauses submission for manual review.","基于 Y2A-Auto 改造，支持批量导入视频，也可按频道或关键词监控更新。图中为流程示意，未使用真实投稿数据。":"I based YT2Bili on Y2A-Auto. It can import videos in batches and track new uploads by channel or keyword. The diagram illustrates the workflow and contains no actual submission data.","GTA 6 预告片重建":"GTA 6 trailer remake","播放所选片段":"Play selected clip","我把约 90 秒的预告片拆成 49 个镜头，用 Three.js 逐一重建场景、光照和相机运动。":"I broke the roughly 90-second trailer into 49 shots. For each one, I rebuilt the scene, lighting and camera movement in Three.js.","选择影片":"Choose a clip","横版重建片段":"Landscape remake","原片与重建对照片段":"Original vs. remake","此处各节选约 10 秒。公开工程仅供个人非商业学习，未收录视频和音轨。":"Each excerpt runs about 10 seconds. The public project is for personal, noncommercial study only. It contains no video or audio tracks.","YouTube 观看重建版":"Watch remake on YouTube","GitHub 源码":"Source on GitHub","作品选集　/　UE5":"Selected work / UE5","汽车三维渲染":"3D automotive rendering","放大查看轮毂特写":"Enlarge the wheel close-up","Tesla Model X 轮毂特写":"Tesla Model X wheel close-up","Tesla Model X　·　轮毂特写":"Tesla Model X · Wheel close-up","镜头贴近车轮，焦点落在轮毂上。金属表面映出天光，车身的轮廓逐渐退到焦外。":"The camera focuses on the rim in a close-up of the wheel. The metal reflects the sky as the outline of the car gradually falls out of focus.","在哔哩哔哩观看成片":"Watch the full video on Bilibili","北京":"Beijing","郑一剑的职业照":"Professional portrait of Yijian Zheng","我开发了":"I built","，用它设计分镜、逐帧审片，独立完成了两条竖屏游戏广告。":" and used it to storyboard, produce and review two vertical game ads frame by frame.","我还把 Lauren Tan 的开源项目":"I also adapted Lauren Tan’s open-source project","适配到 Codex，让不同的智能体分别负责开发、复核和验收。":"for Codex, assigning development, review and final testing to different agents.","从英雄游戏到趣影互动，我用 UE 蓝图还原游戏玩法，制作广告视频，也开发试玩广告。蓝图工具让团队设置关键帧等操作平均提速约":"At Hero Games and Quying Interactive, I recreated gameplay with Unreal Engine Blueprints, produced video ads and developed playable ads. My Blueprint tools sped up tasks like keyframing by an average of","30% 至 40%":"30–40%","。我开发的":". I built","支持边编辑边试玩，公司内部平台将单款广告的质检和打包时间从":"so creators could playtest as they edited. My in-house tools cut testing and packaging time per ad from","2 至 3 天":"two or three days","缩短到":" to","1 天":"one day","常用工具":"Tools I use","打印两页简历":"Print two-page résumé","开源项目":"Open source","B 站空间 ↗":"Bilibili ↗","返回首页":"Back home","关闭大图":"Close image","UE5 游戏视频制作 / 试玩广告开发 / AI 生产工具研发":"UE5 Game Videos / Playable Ads / AI Production Tools","UE5 广告 · 自研 Codex 插件":"Custom Codex plugin for UE5 ads","用插件独立完成":"Used my plugin to produce","。通过 Python 比对审片录屏与成片，将修改意见定位到 UE 定序器的具体帧。":" independently. My Python tool matches review footage to the final cut and pinpoints the exact frame in Sequencer.","多智能体协作 · Codex 适配":"Multi-agent work in Codex","将 Lauren Tan 的开源项目适配到 Codex，按角色配置模型和推理强度。适配版含":"Adapted Lauren Tan’s open-source project for Codex. Set models and reasoning levels by role. Includes","22 套流程":"22 workflows","2024.07 - 至今":"Jul 2024 – Present","主岗变动":"Main roles","2026.05 - 至今":"May 2026 – Present","同期视频工作":"Other roles","AI 视频设计师（兼任）":"AI Video Designer","2026.11 - 至今":"Nov 2026 – Present","试玩广告与带教":"Playable ads and mentoring","为趣加（FunPlus）开发试玩广告":"Built playable ads for FunPlus","每月至少交付 1 款":"delivering at least one a month","，向研发团队反馈 AI 平台问题。":". Reported AI platform issues to its developers.","2026 年 9 月底起带教":"From late September 2026, coached","。两人首月在少量指导下各交付 1 款游戏，随后能独立制作。":". Each shipped a game in their first month with little guidance, then worked independently.","Pulseable · 3D 试玩广告平台":"Pulseable · 3D playable ads","自主开发 Pulseable，支持 AI 辅助开发、可视化编辑和即时试玩，可导出独立 HTML 文件。改用该平台的项目":"Built Pulseable for AI-assisted development, visual editing, live previews and standalone HTML export. Projects that switched","免付趣加平台使用费":" no longer paid FunPlus platform fees","开发 AI 视频创作、模型查看及试玩广告交付工具。单款广告的质检和打包时间":"Built tools for AI video, model review and playable ad delivery. Cut QA and packaging time per ad","由 2 至 3 天缩短至":" from 2–3 days to","，省去外部质检费。":" and eliminated external QA fees.","与趣加逐镜确认角色、场景和动作，协调美术团队补齐素材。负责 UE5 渲染、剪辑与包装，累计制作":"Planned shots, characters and actions with FunPlus and sourced assets with the art team. Rendered in UE5, edited and added motion graphics for","200 多条游戏广告视频":"200+ game ads","蓝图工具":"Blueprint tools","协助团队编写 UE 蓝图，主动引入 AI 辅助开发。自制工具减少了手动设置关键帧的步骤，团队相关操作":"Helped teammates write Blueprints and introduced AI-assisted development. My tools automated keyframe setup, making related tasks","平均提速约 30% 至 40%":" 30–40% faster on average","AI 辅助制作":"AI-assisted production","2026 年 2 至 4 月，用 AI 视频模型制作广告，":"From February to April 2026, used AI video models to produce","每两周完成约 3 条视频":" about three ads every two weeks","自建 AI Agent 团队辅助建模、动画、地编、交互和后期，独立制作 UE5 视频。":"Built a team of AI agents to help with modeling, animation, levels, interaction and post-production on my solo UE5 videos.","北京卓越晨星科技有限公司（英雄游戏）":"Beijing Zhuoyue Chenxing Technology (Hero Games)","为":"For","6 款游戏":"six games","制作":", produced","500 多条买量视频":"500+ user acquisition videos","，其中":", including","至少 300 条使用 UE 制作":" at least 300 in Unreal Engine","。2022 年 7 月由实习转正。":". Became a full-time employee in July 2022 after interning.","参与《星际 52 区》《战双帕弥什》《猎龙联盟》《遇见龙》《遇见龙 2》《圣罗兰骑士团》的推广。":"Promoted Area 52, Punishing: Gray Raven, Inariel Legend, Summon Dragons, Summon Dragons 2 and Knights of Saint Laurent.","与市场团队核对创意，协调美术资产，用 UE 蓝图还原玩法，调整材质与灯光，完成渲染、剪辑和包装。":"Planned ads with marketing, sourced assets, recreated gameplay in Blueprints, set materials and lighting, rendered, edited and added motion graphics.","部分后期包装视频和 UE 视频在投放中取得了较高的点击率和转化率。":"Several motion graphics and Unreal Engine ads achieved high click-through and conversion rates.","肆野视创科技有限公司":"Siye Shichuang Technology","UE4 技术美术、视频设计师":"UE4 Technical Artist & Video Designer","为《戏精桃花源》制作园区漫游。用 UE 定序器从移动观众席的视角，预演福建船厂机械的装拆过程。":"Created a walkthrough for Peach Blossom Theater. Used Sequencer to show the assembly and removal of Fujian shipyard machinery from a moving audience platform.","技术美术、视频设计师、美术总监":"Technical Artist, Video Designer & Art Director","在校时与学长创办工作室，承接 BIM 施工动画和 VR 飞行射击游戏，负责 UE4 场景、材质与蓝图。":"Co-founded the studio with a senior student. Built UE4 environments, materials and Blueprints for BIM construction animations and a VR flight shooter.","教育背景":"Education","艺术与科技（VR 方向）本科":"Bachelor’s in Art and Technology · VR","英语 CET-4":"English · CET-4","专业技能":"Skills","三维制作":"3D","视频后期":"Post","工具开发":"Code","UE 蓝图、Python、Three.js、Codex":"Blueprints, Python, Three.js, Codex","郑一剑　 /　个人简历":"Yijian Zheng   /   Résumé","查看作品选集　→":"Selected work  →","GitHub二维码":"QR code for GitHub","B 站空间二维码":"QR code for Bilibili","飞船与太空舱对接":"A ship docking with a space module","飞船对接":"Ship Docking","舱室战斗":"Onboard Battle","自研 Codex 插件 · UE5 游戏广告":"Custom Codex plugin for UE5 ads","把分镜设计、UE5 制作和审片整合进同一套工具。改片时，用 Python 在不同版本中匹配同一段动作，结合渲染记录回查 Sequencer 帧号，逐帧核对角色动作与 Niagara 特效。":"Combined storyboarding, UE5 production and review in a single tool. After each edit, my Python tool matches the same action across cuts and uses render logs to find the Sequencer frame where I check character motion and Niagara effects.","《FND_修飞船》":"FND_Ship Repair","12 月 24 日第六版通过验收":"Sixth cut approved on Dec 24","8 小时 54 分 21 秒":"8h 54m 21s","实际工时 · 并行去重":"Active time¹","18 小时 51 分 34 秒":"18h 51m 34s","首次启动至交付":"Start to delivery","约 54 元":"≈ CNY 54","套餐折算成本":"Est. plan cost","统计涵盖 6 个制作主会话和 57 个子代理会话。折算金额仅计 AI 套餐用量。":"¹ Overlaps counted once across 6 main and 57 subagent sessions. Cost covers AI plan usage only.","Codex 插件适配":"Codex plugin adaptation","将开源工作流封装为 Codex 插件。为并行任务划分各代理可修改的文件，避免互相覆盖。关键改动由未参与开发的代理独立复核，再由主代理按实际使用流程验收。":"Packaged the open-source workflow as a Codex plugin. Assigned separate files to each agent to prevent overwrites. An independent agent reviews major changes before the lead tests the full workflow.","三维影像":"3D films","GTA 6 预告片重建 · YouTube 4K60":"GTA 6 trailer remake · YouTube 4K60","将约 90 秒的预告片拆成":"Broke the 90-second trailer into","49 个镜头":"49 shots","，用 Three.js 逐镜重建场景、光照和相机运动。":" and rebuilt each scene, lighting setup and camera move in Three.js.","GitHub 源码 ↗":"Source on GitHub ↗","Tesla Model X · UE5 汽车三维渲染":"Tesla Model X · UE5 automotive render","用 UE5 渲染汽车短片。镜头贴近轮毂，金属表面映出天光，车身轮廓逐渐虚化。":"Rendered a short in UE5. Sky reflections highlight the wheel as the body falls out of focus.","游戏与交互":"Games and interaction","点钞越快，进纸声越密。机温达到 80°C 时，机身抖动并自动降速。":"Bills click faster as the count rises. At 80°C the machine shakes and slows down.","用 0 和 1 示范规则，让灯阵接手生产。32 张工单通向两个结局。":"Teach the array to work with 0s and 1s. Play 32 tasks to reach one of two endings.","用手势引导墨潮，分兵包夹对手。含 20 关战役和局域网对抗。":"Split streams of ink to flank opponents in a 20-level campaign or over a LAN.","负责原作网页版的竖屏适配与简体中文界面，常用操作移至底栏。":"Adapted the web game for portrait play, added Simplified Chinese and moved controls to the bottom.","创作与效率工具":"Production tools","自主开发 3D 试玩广告平台。创作者可用 AI 修改工程，在可视化编辑器中调整场景、即时试玩，并导出能独立运行的 HTML。":"Built a 3D playable ad platform for AI-assisted editing, visual scene design, live previews and standalone HTML export.","在线试麦 ↗":"Try the meter ↗","开发麦克风输入监测工具。桌面音量条在安静 3 秒后可自动变淡，有声音时恢复显示。发布 Windows、macOS、Linux 和 Web 版。":"Built a mic meter for Windows, macOS, Linux and the web. The desktop bar fades after three quiet seconds and returns when sound resumes.","开发 Codex 任务看板。把多台电脑上的会话关联到同一张任务卡，合并重复记录，预览最新进展，拖动卡片更新任务状态。":"Built a Codex board that links sessions across computers, merges duplicates and previews progress. Drag a card to update its status.","选定 Whisper large-v3-turbo，在 Codex 协助下用 MLX 将语音转写服务部署到 Mac 并接入平台。用 DeepSeek 翻译、润色字幕，交给 FFmpeg 压制。":"Chose Whisper large-v3-turbo and used MLX with Codex to run transcription locally on a Mac. Integrated DeepSeek for translation and editing, then FFmpeg to burn in subtitles.","更多作品":"More","A2V · 视频制作工作流":"A2V · Video workflow","RattleFold · 菜单栏工具":"RattleFold · Menu bar","FunDesk · 桌面互动":"FunDesk · Desktop pet","在交互简历的「作品选集」中打开「UE5 广告实录」，查看视频和制作记录":"Open UE5 game ads under Selected work for both ads and the production log.","←　返回简历":"←  Back to résumé","退出试玩":"Exit","切换全屏":"Toggle full screen","全屏":"Full screen","正在载入游戏":"Loading game…","重新载入":"Retry","按 0 或 1 完成第一张工单":"Press 0 or 1 to complete your first task.","按住点钞键，注意机温":"Hold Count and watch the machine temperature.","选择单机战役，按住并拖动引流":"Choose Campaign, then drag to guide the ink.","竖屏试玩 · 点击农场收获韭葱":"Portrait demo · Tap a farm to harvest leeks.","播放全片":"Play full ad","浏览器未能播放视频。请检查网络连接，或在 Chrome、Safari 中重试。":"The video couldn’t play. Check your connection or try Chrome or Safari.","UE5 竖屏游戏广告　/　全片":"Vertical UE5 game ads / Full length","关闭":"Close","选择广告视频":"Choose a game ad","从太空中采集晶体，升级飞船并对接失散的舱段。舱门打开后，镜头跟随角色进入战斗。":"Collect crystals in space, upgrade the ship and dock with a lost module. As the hatch opens, the camera follows the character into battle.","全片 · 01:09":"Full ad · 01:09","进入被占领的舱室，击退敌人、救助同伴。随着舱室逐步连通，战斗范围也在扩大。":"Enter the occupied cabins, fight off enemies and rescue the crew. The battle spreads as more rooms connect.","全片 · 01:07":"Full ad · 01:07","《FND_修飞船》制作记录":"FND_Ship Repair · Production log","从零开始制作，第六版于 12 月 24 日 18:01 通过验收。统计涵盖 6 个制作主会话和 57 个子代理会话。":"I built the ad from scratch. The sixth cut was approved at 18:01 on Dec 24. The log covers 6 main sessions and 57 subagent sessions.","工时 · 并行去重":"Active time, overlaps counted once","所有代理累计工作 16 小时 58 分 43 秒。折算金额仅计本项目的 AI 套餐用量。":"All agents logged a combined 16h 58m 43s. The estimate covers only this project’s share of the AI plan.","查看原始记录":"View full log","制作记录原图":"Production log · English translation","截至第六版验收，共 6 个制作主会话和 57 个子代理会话，实际工时 8 小时 54 分 21 秒，代理累计 16 小时 58 分 43 秒，启动至交付 18 小时 51 分 34 秒。含缓存共 5.78 亿 Token，非缓存输入及输出共 1,022.81 万 Token，输入缓存命中率 98.47%，项目周额度消耗估算约 7%，套餐折算约 54 元人民币。":"Through approval of cut six, 6 main and 57 subagent sessions totaled 8h 54m 21s of active work and 16h 58m 43s of agent time. Delivery took 18h 51m 34s. Of 578 million tokens, 10,228,100 were uncached input and output. Input cache hits reached 98.47%. Estimated usage was 7% of the weekly allowance, or about CNY 54.","、":", ","、Photoshop、Codex、Python":", Photoshop, Codex, Python","。":".","，":", ","（Playable Ads）":"","Unreal Engine 4 / 5、3ds Max、Substance Painter":"Unreal Engine 4 / 5, 3ds Max, Substance Painter","After Effects、Premiere Pro、Photoshop":"After Effects, Premiere Pro, Photoshop","YT2Bili（Y2A）":"YT2Bili (Y2A)","Leek Factory Tycoon　/　Build 52":"Web version / Build 52"}
+  const root=document.documentElement
+  const key='yijian.resume.language'
+  const bindings=[]
+  const controls=[...document.querySelectorAll('[data-language]')]
+  const english=()=>root.lang==='en'
+  const t=source=>english() ? dictionary[source] ?? source : source
+  const nodes=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT)
+  while(nodes.nextNode()){
+    const node=nodes.currentNode
+    if(node.length>2048||node.parentElement.matches('style,script,noscript'))continue
+    const source=node.data, phrase=source.trim()
+    if(!Object.hasOwn(dictionary,phrase))continue
+    const translated=source.replace(phrase,()=>dictionary[phrase])
+    bindings.push(()=>node.data=english()?translated:source)
+  }
+  for(const name of ['title','aria-label','alt','data-mini','data-label','data-desc','data-hint','content']){
+    for(const element of document.querySelectorAll('['+name+']')){
+      const source=element.getAttribute(name)
+      if(Object.hasOwn(dictionary,source))bindings.push(()=>element.setAttribute(name,t(source)))
+    }
+  }
+  for(const image of document.querySelectorAll('img[data-img]')){
+    const id=image.dataset.img
+    if(document.getElementById('asset-en-'+id))image.dataset.localized=id
+  }
+  function picture(id){
+    const translated=english()&&document.getElementById('asset-en-'+id)
+    return (translated||document.getElementById('asset-'+id)).textContent
+  }
+  function apply(lang){
+    root.lang=lang
+    document.getElementById('r-doc').lang=lang
+    for(const render of bindings)render()
+    for(const button of controls){
+      button.lastElementChild.textContent=english()?'中文':'EN'
+      button.lastElementChild.lang=english()?'zh-CN':'en'
+      button.title=english()?'Switch to Chinese':'切换到英文'
+      button.setAttribute('aria-label',button.lastElementChild.textContent+' · '+button.title)
+    }
+    for(const image of document.querySelectorAll('img[data-localized][src]'))image.src=picture(image.dataset.localized)
+    window.dispatchEvent(new CustomEvent('resume:language',{detail:lang}))
+    const game=document.getElementById('fo-game-frame')?.contentWindow
+    if(game)game.dispatchEvent(new game.CustomEvent('resume:language',{detail:lang}))
+  }
+  function readingPosition(container){
+    const y=container.scrollTop
+    if(!y)return ()=>container.scrollTop=0
+    const bottom=container.scrollHeight-container.clientHeight
+    if(y>=bottom-2)return ()=>container.scrollTop=container.scrollHeight
+    const dialog=container.matches('dialog')
+    const scope=dialog?container:document.querySelector('.view:not([hidden])')
+    const middle=dialog?container.getBoundingClientRect().top+container.clientHeight/2:innerHeight/2
+    const items=scope.querySelectorAll('.film-card,.fo-tile,article,details,figure,.g-path li,.fo-more,.fo-content p,.prose p,.ue-record,.ue-screen,.ue-caption')
+    const near=[...items].map(node=>({node,rect:node.getBoundingClientRect()}))
+      .filter(({rect})=>rect.width&&rect.height&&rect.bottom>0&&rect.top<innerHeight)
+      .sort((a,b)=>Math.abs(a.rect.top-middle)-Math.abs(b.rect.top-middle))[0]
+    return ()=>{
+      if(near)container.scrollTop+=near.node.getBoundingClientRect().top-near.rect.top
+      else container.scrollTop=y
+    }
+  }
+  function choose(){
+    const lang=english()?'zh-CN':'en'
+    const url=new URL(location.href)
+    const dialog=this.closest('dialog')
+    const restorePage=readingPosition(document.scrollingElement)
+    const restoreDialog=dialog&&readingPosition(dialog)
+    if(url.protocol!=='file:'&&url.searchParams.has('lang')){
+      url.searchParams.set('lang',lang==='en'?'en':'zh')
+      history.replaceState(history.state,'',url)
+    }
+    try{localStorage.setItem(key,lang)}catch{}
+    apply(lang)
+    restorePage()
+    restoreDialog?.()
+  }
+  let preferred=new URL(location.href).searchParams.get('lang')
+  if(!preferred)try{preferred=localStorage.getItem(key)}catch{}
+  for(const button of controls){
+    button.addEventListener('click',choose)
+    button.addEventListener('keydown',e=>{
+      if(e.key===' '||e.key==='Enter')e.stopPropagation()
+    })
+  }
+  apply(preferred==='en'?'en':'zh-CN')
+  return {english,t,picture,onChange:render=>window.addEventListener('resume:language',render)}
+})()
+</script>
+<script>'use strict';
 const $=s=>document.querySelector(s),many=s=>Array.from(document.querySelectorAll(s));
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 const clamp=(n,lo,hi)=>Math.min(hi,Math.max(lo,n)),tau=Math.PI*2;
@@ -3597,14 +3970,15 @@ let sampleTimer=0,showing=false;
 function marker(){
   const isMatrix=selected===matrixButton;
   scene.dataset.effect=app.dataset.skin=selected.dataset.effect;
-  scene.setAttribute('aria-label',isMatrix?'郑一剑的交互简历':'郑一剑的经历时间线');
+  scene.setAttribute('aria-label',locale.t(isMatrix?'郑一剑的交互简历':'郑一剑的经历时间线'));
   if(!scene.hidden){
-    $('.mast .brand').setAttribute('aria-label',isMatrix?'返回首页':'返回时间线');
+    $('.mast .brand').setAttribute('aria-label',locale.t(isMatrix?'返回首页':'返回时间线'));
     $('meta[name=theme-color]').content=isMatrix?'#030706':'#121315'
   }
   choices.forEach(button=>button.setAttribute('aria-pressed',String(button===selected)));
 }
 marker();
+locale.onChange(marker);
 function endSample(){clearTimeout(sampleTimer);showing=false}
 function chooseLook(button,sample=false){
   if(scene.hidden||switching)return;
@@ -3630,7 +4004,7 @@ function chooseLook(button,sample=false){
   run()
 }
 choices.forEach(button=>button.addEventListener('click',()=>chooseLook(button,true)));
-const cards=many('.q-strip a').map(a=>({pic:a.querySelector('img'),name:a.querySelector('div').textContent,art:null}));
+const cards=many('.q-strip a').map(a=>({pic:a.querySelector('img'),label:a.querySelector('div'),art:null}));
 const idle=fn=>window.requestIdleCallback?requestIdleCallback(fn,{timeout:115}):requestAnimationFrame(fn);
 function tiny(index=0){
 const card=cards[index];if(!card)return;
@@ -3652,6 +4026,7 @@ idle(()=>tiny(index+1))
 if(img.decode)img.decode().then(done,done);else if(img.complete)done();else img.addEventListener('load',done,{once:true});
 }
 requestAnimationFrame(()=>idle(()=>tiny()));
+locale.onChange(()=>{for(const card of cards)card.art=null;tiny()});
 function presample(i=0){
 if(document.hidden||scene.hidden||selected!==matrixButton)return;
 if(i===0)scene.classList.add('prepared');
@@ -3751,7 +4126,7 @@ ctx.fillStyle='#dfe6f4';ctx.globalAlpha=(compact?.84:.74)*reveal;
 ctx.fillRect(edge-1,yy,1,ch*.19);ctx.fillRect(edge-1,yy+ch*.81,1,ch*.19);
 if(labels){
 ctx.textAlign='center';ctx.textBaseline='top';ctx.font='450 '+fs+'px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
-ctx.fillText(card.name,edge-cw*.5,yy+ch+(compact?3:wide?7:5),labelW);
+ctx.fillText(card.label.textContent,edge-cw*.5,yy+ch+(compact?3:wide?7:5),labelW);
 }
 }
 ctx.restore()
@@ -4512,16 +4887,20 @@ el.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'trans
 }
 }
 for(const btn of document.querySelectorAll('.fo-flip')){
-btn.addEventListener('click',()=>{
-const show=btn.getAttribute('aria-pressed')!=='true';
-btn.setAttribute('aria-pressed',String(show));
-btn.querySelector('.fo-kind').textContent=show?btn.dataset.label:'机制图解';
-btn.querySelector('.fo-action span').textContent=show?'查看图解':'查看封面';
-});
+  function describe(){
+    const show=btn.getAttribute('aria-pressed')==='true';
+    btn.querySelector('.fo-kind').textContent=show?btn.dataset.label:locale.t('机制图解');
+    btn.querySelector('.fo-action span').textContent=locale.t(show?'查看图解':'查看封面');
+  }
+  locale.onChange(describe);
+  btn.addEventListener('click',()=>{
+    btn.setAttribute('aria-pressed',String(btn.getAttribute('aria-pressed')!=='true'));
+    describe();
+  });
 }
 function source(img){
 if(img.hasAttribute('data-img')){
-img.src=document.getElementById('asset-'+img.dataset.img).textContent;
+img.src=locale.picture(img.dataset.img);
 img.removeAttribute('data-img')
 }
 }
@@ -4918,6 +5297,29 @@ stage=(i+6)%6;
 if(update)history.replaceState(null,'','#quying/'+stages[stage].dataset.role);
 growth.select(stage,update?move:0)
 }
+function updateNavigation(id){
+const digital=app.dataset.skin==='matrix'||id==='experience';
+const isPiece=id.startsWith('case-')||id==='tesla'||id==='tools';
+const campus=id==='school'||id==='studio';
+const brand=$('.mast .brand');
+const parent=isPiece&&history.state?.period;
+const inIndex=digital&&journey.slice(0,5).includes(id);
+brand.href=parent?'#quying/'+parent:(isPiece||id==='videos')?'#work':inIndex?'#experience':'#home';
+const label=parent?'趣影互动':(isPiece||id==='videos')?'作品选集':inIndex?'工作经历':digital?'首页':'时间线';
+$('#fo-parent').textContent=locale.t(label);
+if(campus){
+const pager=$('#school .pager'),study=id==='school',prev=pager.firstElementChild,next=pager.lastElementChild;
+prev.href=study?(digital?'#experience':'#home'):'#school';
+prev.lastChild.textContent=locale.t(study?(digital?'工作经历':'时间线'):'河北美术学院');
+next.href=study?'#studio':'#theatre';
+next.firstChild.textContent=locale.t(study?'因果工作室':'肆野视创');
+pager.querySelector('small').textContent=(study?'01':'02')+'　/　05';
+}
+brand.setAttribute('aria-label',(locale.english()?'Back to ':'返回')+locale.t(parent?'趣影互动所选岗位':label));
+
+document.title=id==='home'?locale.t('郑一剑｜交互简历与作品集'):locale.t(nameOf[id])+(locale.english()?' | Yijian Zheng':'｜郑一剑');
+return digital;
+}
 function switchScreen(id,i){
 line.reset();growth.stop();
 if(viewer.open)viewer.close();
@@ -4932,28 +5334,13 @@ if(tab.hash==='#'+id)tab.setAttribute('aria-current','page');else tab.removeAttr
 if(window.foStopVideo&&id!=='case-coast')foStopVideo();
 if(window.foInitFilm&&id==='case-coast')foInitFilm();
 const night=isNight(id),isPiece=id.startsWith('case-')||id==='tesla'||id==='tools';
-const brand=$('.mast .brand');
-const parent=isPiece&&history.state?.period;
-const digital=app.dataset.skin==='matrix'||id==='experience';
-const inIndex=digital&&journey.slice(0,5).includes(id);
-brand.href=parent?'#quying/'+parent:(isPiece||id==='videos')?'#work':inIndex?'#experience':'#home';
-const label=parent?'趣影互动':(isPiece||id==='videos')?'作品选集':inIndex?'工作经历':digital?'首页':'时间线';
-$('#fo-parent').textContent=label;
-if(campus){
-const pager=$('#school .pager'),study=id==='school',prev=pager.firstElementChild,next=pager.lastElementChild;
-prev.href=study?(digital?'#experience':'#home'):'#school';
-prev.lastChild.textContent=study?(digital?'工作经历':'时间线'):'河北美术学院';
-next.href=study?'#studio':'#theatre';
-next.firstChild.textContent=study?'因果工作室':'肆野视创';
-pager.querySelector('small').textContent=(study?'01':'02')+'　/　05';
-}
-brand.setAttribute('aria-label','返回'+(parent?'趣影互动所选岗位':label));
+const digital=updateNavigation(id);
 app.classList.toggle('matrix-index',id==='experience');
 if(!night)light.off();
 app.classList.toggle('in-story',id!=='home');app.classList.toggle('dark',night);document.body.classList.toggle('night',night);
 $('meta[name=theme-color]').content=digital||id!=='home'?'#030706':'#121315';
 screens.forEach(section=>section.hidden=section!==here);
-document.title=id==='home'?'郑一剑｜交互简历与作品集':nameOf[id]+'｜郑一剑';
+
 many('.mast nav a').forEach(a=>{if(a.hash==='#'+(isPiece?'work':id))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
 window.scrollTo(0,0);
 if(id==='home'||id==='experience')line.setup();
@@ -5073,6 +5460,11 @@ function rescale(){
 if(locationKey==='home'||locationKey==='experience')line.setup();if(locationKey==='quying')growth.resize()
 }
 window.addEventListener('resize',rescale);
+locale.onChange(()=>{
+  updateNavigation(locationKey);
+  if(viewer.open)showPhoto(history.state.photo);
+  rescale();
+});
 motion.addEventListener('change',()=>{if(motion.matches&&switching){const {id,index}=parseRoute();transition(id,index)}else rescale()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)line.reset();else rescale()});
 if('scrollRestoration' in history)history.scrollRestoration='manual';
@@ -5088,21 +5480,39 @@ $('#print').onclick=()=>window.print();
 
 const initial=parseRoute();switchScreen(initial.id,initial.index);
 </script>
-<dialog id="fo-game" aria-labelledby="fo-game-title" aria-describedby="fo-game-note"><div id="fo-stage">
-    <div class="fo-gamebar">
-    <button type="button" id="fo-game-close" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="fo-ic" aria-hidden="true"><path d="M21 12H3m7 7-7-7 7-7"/></svg>退出试玩</button>
-    <b id="fo-game-title"></b>
-    <button type="button" id="fo-game-size" aria-label="切换全屏">全屏</button></div>
-    <div id="fo-dock"><div class="fo-wait" role="status"><span></span><p>正在载入游戏</p><button type="button" id="fo-retry" hidden>重新载入</button></div></div>
-    <p id="fo-game-note"></p></div></dialog><div hidden translate="no" id="fo-data-binary" data-hint="按 0 或 1 完成第一张工单" data-hash="d15b03dd970b3f32e2e4a244628c0fa6720e5aabc3ad438913a1e0b3af06ef06" data-size="65592" data-url="assets/974e9e8f04a10df3.bin"></div><div hidden translate="no" id="fo-data-count" data-hint="按住点钞键，注意机温" data-hash="413e6ae11db0d93091b04ff213ebc9c8723719d6e2d21b033ed11ac96cbee586" data-size="143980" data-url="assets/aac40e09e9c0612e.bin"></div><div hidden translate="no" id="fo-data-tide" data-hint="选择单机战役，按住并拖动引流" data-hash="9a8b7b21bcd105a00264384b901fbfa8240cd6efb120bd03b4bd1ca4e1f51e58" data-size="1660167" data-url="assets/418e566560bfacc4.bin"></div><div hidden translate="no" id="media-wide"  data-cover="assets/8a5ac8c6809cdbc5.avif" data-url="assets/d79fd53f211db5d8.mp4"></div><div hidden translate="no" id="media-compare"  data-cover="assets/9df87966af2718b4.avif" data-url="assets/22f244654a808254.mp4"></div><div hidden translate="no" id="fo-data-portrait" data-hint="竖屏试玩 · 点击农场收获韭葱" data-hash="84f00c4a06cd2287d445176b58a2f0f63626a79bf69d3db6eca39623ba5d4cc6" data-size="3196205" data-url="assets/70dfe196442d7206.bin"></div><script>(()=>{
+<script>(()=>{
  const host=document.getElementById('case-coast'),video=host.querySelector('video'),play=host.querySelector('.fo-playfilm'),buttons=Array.from(host.querySelectorAll('[data-film]')),notice=host.querySelector('#fo-playerr');
  let current;
+ function selectedMedia(){
+   return document.getElementById('media-'+current+(current==='compare'&&locale.english()?'-en':''));
+ }
+ function describeFilm(){
+   video.setAttribute('aria-label',locale.t(current==='wide'?'横版重建片段':'原片与重建对照片段'));
+   notice.textContent=locale.t('请在支持 MP4 的浏览器中点按播放。');
+ }
+ locale.onChange(()=>{
+   describeFilm();
+   if(current!=='compare')return;
+   const position=video.currentTime,paused=video.paused,rate=video.playbackRate;
+   const active=video.hasAttribute('src');
+   pauseAndUnload();
+   video.poster=selectedMedia().dataset.cover;
+   if(active){
+     video.preload='auto';
+     prepare();
+     video.currentTime=position;
+     video.playbackRate=rate;
+     video.controls=true;
+     play.hidden=true;
+     if(!paused)playback();
+   }
+ });
  function selectFilm(key){
    if(current===key)return;
    pauseAndUnload();
    host.dataset.ratio=current=key;
-   video.setAttribute('aria-label',key==='wide'?'横版重建片段':'原片与重建对照片段');
-   const poster=document.getElementById('media-'+current).dataset.cover;
+   describeFilm();
+   const poster=selectedMedia().dataset.cover;
    if(poster)video.poster=poster;
    else{video.removeAttribute('poster');video.preload='metadata';}
    if(!poster)prepare();
@@ -5114,12 +5524,12 @@ const initial=parseRoute();switchScreen(initial.id,initial.index);
    play.hidden=false;notice.hidden=true;video.controls=false;
  }
  function prepare(){
-   if(!video.hasAttribute('src'))video.src=document.getElementById('media-'+current).dataset.url;
+   if(!video.hasAttribute('src'))video.src=selectedMedia().dataset.url;
  }
  function playback(){
   prepare();
   play.hidden=true;video.controls=true;notice.hidden=true;
-  video.play().catch(err=>{if(err.name!=='AbortError'&&video.hasAttribute('src')){play.hidden=false;notice.hidden=false;notice.textContent='请在支持 MP4 的浏览器中点按播放。'}})
+  video.play().catch(err=>{if(err.name!=='AbortError'&&video.hasAttribute('src')){play.hidden=false;notice.hidden=false}})
  }
  buttons.forEach(el=>el.onclick=()=>{selectFilm(el.dataset.film);playback()});
  play.onclick=playback;
@@ -5130,14 +5540,15 @@ const initial=parseRoute();switchScreen(initial.id,initial.index);
  window.foStopVideo=pauseAndUnload;
  window.addEventListener('pagehide',pauseAndUnload)
 })();
-</script><script>(()=>{
+</script>
+<script>(()=>{
  const doc=document,one=q=>doc.querySelector(q),modal=one('#fo-game'),dock=one('#fo-dock'),busy=one('.fo-wait'),retry=one('#fo-retry'),size=one('#fo-game-size');
  let token=0,frame=null,source=null,alarm,previous=null;
  const root=one('#fo-stage');
  const full=()=>doc.fullscreenElement===root||doc.webkitFullscreenElement===root;
  const enter=root.requestFullscreen||root.webkitRequestFullscreen;
  const leave=doc.exitFullscreen||doc.webkitExitFullscreen;
- const sync=()=>{size.textContent=full()?'还原':'全屏'};
+ const sync=()=>{size.textContent=locale.t(full()?'还原':'全屏')};
  if(!enter||!leave||!(doc.fullscreenEnabled||doc.webkitFullscreenEnabled))size.style.visibility='hidden';
  size.onclick=async()=>{
    try{if(full())await leave.call(doc);else await enter.call(root)}catch(_){size.style.visibility='hidden'}
@@ -5167,8 +5578,20 @@ const initial=parseRoute();switchScreen(initial.id,initial.index);
    if(goBack&&history.state?.foGame)history.back();
    previous?.focus({preventScroll:true});
  }
+ let problem='';
+ function describeGame(){
+   sync();
+   const key=modal.dataset.kind;
+   if(!key)return;
+   const title=one('#heading-'+key).textContent;
+   one('#fo-game-title').textContent=title;
+   one('#fo-game-note').textContent=one('#fo-data-'+key).dataset.hint;
+   busy.querySelector('p').textContent=problem?locale.t(problem):(locale.english()?'Loading ':'正在载入')+title;
+   if(frame)frame.title=title+locale.t(' · 在线试玩');
+ }
+ locale.onChange(describeGame);
  function failure(err){
-    busy.hidden=false;busy.querySelector('p').textContent=err;
+    busy.hidden=false;problem=err;describeGame();
     retry.hidden=false;
  }
  async function unpack(payload){
@@ -5185,17 +5608,13 @@ const initial=parseRoute();switchScreen(initial.id,initial.index);
    unmount();
    const job=token;
    busy.hidden=false;retry.hidden=true;
-   busy.querySelector('p').textContent='正在载入'+one('#heading-'+key).textContent;
+   problem='';describeGame();
    alarm=setTimeout(()=>{if(job===token)failure('载入时间较长，请检查浏览器是否支持 WebGL 和本地存储。')},24000);
    try{
      const original=cached||await unpack(one('#fo-data-'+key));
      if(job!==token||!modal.open)return;
      source=original;
      let html=original;
-     if(key==='tide'){
-       html=html.replace("{detail:'20 关战役  ·  经典双泵回廊'", "{style:'primary',detail:'20 关战役  ·  经典双泵回廊'")
-         .replace("'局域网联机',()=>{info='';go('network');},{style:'primary',detail:'2–4 人同网对抗  ·  双泵潮湾'", "'局域网说明',()=>notify('网页版仅开放单机战役，局域网对战需要另行启动服务。',5000),{detail:'网页版仅开放单机战役'");
-     }
      if(key==='portrait'){
        const stub='window.leekReviewActive = window.leekBlobMode';
        html=html.replace(stub,'window.leekBlobMode='+String(mode)+';window.leekReopen=window.parent.foRestartFactory;'+stub)
@@ -5203,7 +5622,7 @@ const initial=parseRoute();switchScreen(initial.id,initial.index);
      const csp='<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\' data: blob:; img-src data: blob:; media-src data: blob:; font-src data: blob:; script-src \'unsafe-inline\' \'unsafe-eval\' data: blob:; worker-src blob:; connect-src data: blob:; frame-src \'self\' about: blob: data:; form-action \'none\'; object-src \'none\'">';
      frame=doc.createElement('iframe');
      frame.id='fo-game-frame';
-     frame.title=one('#heading-'+key).textContent+' · 在线试玩';
+     describeGame();
      frame.allow='autoplay; fullscreen';
      frame.referrerPolicy='no-referrer';
      frame.addEventListener('load',()=>{
@@ -5231,7 +5650,7 @@ const initial=parseRoute();switchScreen(initial.id,initial.index);
    }catch(err){
      if(job!==token)return;
      clearTimeout(alarm);
-     failure(err.message?.startsWith('请')?err.message:'无法载入游戏，请使用新版浏览器。')
+     failure(/^(请|游戏)/.test(err.message)?err.message:'无法载入游戏，请使用新版浏览器。')
    }
  }
  window.foRestartFactory=mode=>{if(modal.open&&modal.dataset.kind==='portrait')loadGame('portrait',mode===true)};
@@ -5241,11 +5660,10 @@ const initial=parseRoute();switchScreen(initial.id,initial.index);
    const k=btn.dataset.play;
    modal.dataset.kind=k;
    modal.style.setProperty('--tint',getComputedStyle(btn).getPropertyValue('--tint'));
-   one('#fo-game-title').textContent=one('#heading-'+k).textContent;
-   one('#fo-game-note').textContent=one('#fo-data-'+k).dataset.hint;
+
    doc.documentElement.classList.add('fo-playing');
    modal.showModal();
-   if(push)history.pushState({foGame:k},'',location.href);
+   if(push)history.pushState({...history.state,foGame:k},'',location.href);
    loadGame(k);
  }
  doc.querySelectorAll('button[data-play]').forEach(btn=>btn.onclick=()=>show(btn));
@@ -5263,37 +5681,8 @@ const initial=parseRoute();switchScreen(initial.id,initial.index);
  });
  if(history.state?.foGame)history.replaceState(null,'',location.href);
 })();
-</script><dialog id="ue-theatre" aria-labelledby="ue-label">
-    <div class="ue-shell">
-      <div class="ue-screen">
-        <video playsinline preload="none" aria-describedby="ue-text"></video>
-        <button class="ue-start" type="button"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="35" fill="#1116" stroke="currentColor" stroke-width="1.4"/><path fill="currentColor" d="M29 22v28l22-14z"/></svg>播放全片</button>
-        <div class="ue-alert" hidden>浏览器未能播放视频。请检查网络连接，或在 Chrome、Safari 中重试。</div>
-      </div>
-      <div class="ue-info">
-        <div class="ue-heading"><div><div class="ue-type">UE5 竖屏游戏广告　/　全片</div><h2 id="ue-label">UE Ad Studio</h2></div><button type="button" class="ue-close" aria-label="关闭"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
-        <div class="ue-buttons" role="group" aria-label="选择广告视频"><button type="button" data-cut="ue-file-13" data-url="assets/5e2b27a0663a5c10.mp4" data-desc="从太空中采集晶体，升级飞船并对接失散的舱段。舱门打开后，镜头跟随角色进入战斗。"><img loading="lazy" src="assets/08670a8fd711b233.jpg" alt=""><span>飞船对接<small>全片 · 01:09</small></span></button><button type="button" data-cut="ue-file-15" data-url="assets/fa2d152add9cfe24.mp4" data-desc="进入被占领的舱室，击退敌人、救助同伴。随着舱室逐步连通，战斗范围也在扩大。"><img loading="lazy" src="assets/d140d316ddf785e6.jpg" alt=""><span>舱室战斗<small>全片 · 01:07</small></span></button></div>
-        <p id="ue-text" class="ue-caption" aria-live="polite"></p>
-        <div class="ue-record">
-          <h3>《FND_修飞船》制作记录</h3>
-          <p>从零开始制作，第六版于 12 月 24 日 18:01 通过验收。统计涵盖 6 个制作主会话和 57 个子代理会话。</p>
-          <dl>
-            <div><dt>工时 · 并行去重</dt><dd>8:54:21</dd></div>
-            <div><dt>首次启动至交付</dt><dd>18:51:34</dd></div>
-            <div><dt>套餐折算成本</dt><dd>约 54 元</dd></div>
-          </dl>
-          <p class="ue-note">所有代理累计工作 16 小时 58 分 43 秒。折算金额仅计本项目的 AI 套餐用量。</p>
-          <button class="ue-source" type="button">查看原始记录 <span aria-hidden="true">↗</span></button>
-        </div>
-      </div>
-    </div>
-    </dialog>
-    <dialog id="ue-log" aria-labelledby="ue-log-title">
-      <div class="ue-log-top"><h3 id="ue-log-title">制作记录原图</h3><button type="button" class="ue-close" aria-label="关闭"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
-      <img loading="lazy" alt="截至第六版验收，共 6 个制作主会话和 57 个子代理会话，实际工时 8 小时 54 分 21 秒，代理累计 16 小时 58 分 43 秒，启动至交付 18 小时 51 分 34 秒。含缓存共 5.78 亿 Token，非缓存输入及输出共 1,022.81 万 Token，输入缓存命中率 98.47%，项目周额度消耗估算约 7%，套餐折算约 54 元人民币。" src="assets/c4704a7f4eef94b4.jpg">
-    </dialog>
-    
-    <script>;(()=>{
+</script>
+<script>;(()=>{
   const cinema=document.getElementById('ue-theatre')
   const ledger=document.getElementById('ue-log')
   const video=cinema.querySelector('video')
@@ -5307,13 +5696,19 @@ const initial=parseRoute();switchScreen(initial.id,initial.index);
     video.removeAttribute('src')
     video.load()
   }
+  function describeClip(){
+    if(!chosen)return
+    const label=chosen.querySelector('span')
+    video.setAttribute('aria-label',label.firstChild.textContent+' · '+label.querySelector('small').textContent)
+    summary.textContent=chosen.dataset.desc
+  }
+  locale.onChange(describeClip)
   function choose(button){
     unload()
     chosen=button
     for(const clip of buttons)clip.setAttribute('aria-pressed',String(clip===chosen))
     video.poster=button.querySelector('img').src
-    video.setAttribute('aria-label',button.innerText.trim().replace(/\s+/g,' '))
-    summary.textContent=button.dataset.desc
+    describeClip()
     issue.hidden=true
     start.hidden=false
     video.controls=false
@@ -5372,4 +5767,5 @@ const initial=parseRoute();switchScreen(initial.id,initial.index);
   })
   window.addEventListener('pagehide',()=>video.pause())
 })()
-</script></body></html>
+</script>
+</body></html>
